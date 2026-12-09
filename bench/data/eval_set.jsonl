@@ -1,0 +1,26 @@
+{"id": "e01", "text": "Yesterday I go to the cinema with my friends.", "has_error": true, "expect": ["i went to the cinema"]}
+{"id": "e02", "text": "She don't like coffee very much.", "has_error": true, "expect": ["she doesn't like|she does not like"]}
+{"id": "e03", "text": "I am living in Istanbul since five years.", "has_error": true, "expect": ["have been living|'ve been living|have lived|'ve lived", "for five years"]}
+{"id": "e04", "text": "He is more taller than his brother.", "has_error": true, "expect": ["he is taller|he's taller"]}
+{"id": "e05", "text": "I am agree with you about that.", "has_error": true, "expect": ["i agree with you"]}
+{"id": "e06", "text": "Can you explain me the rules of the game?", "has_error": true, "expect": ["explain the rules of the game to me|explain to me the rules"]}
+{"id": "e07", "text": "I have visited Paris last summer.", "has_error": true, "expect": ["i visited paris"]}
+{"id": "e08", "text": "There is many people in the park today.", "has_error": true, "expect": ["there are many people|there are a lot of people|there are lots of people"]}
+{"id": "e09", "text": "I didn't went to work today because I was sick.", "has_error": true, "expect": ["didn't go to work|did not go to work"]}
+{"id": "e10", "text": "My sister works as a engineer in a big company.", "has_error": true, "expect": ["as an engineer"]}
+{"id": "e11", "text": "I look forward to meet you next week.", "has_error": true, "expect": ["forward to meeting you"]}
+{"id": "e12", "text": "We discussed about the project yesterday.", "has_error": true, "expect": ["discussed the project"]}
+{"id": "e13", "text": "If I will have time, I will call you tomorrow.", "has_error": true, "expect": ["if i have time"]}
+{"id": "e14", "text": "I'm interesting in learning new languages.", "has_error": true, "expect": ["interested in learning"]}
+{"id": "e15", "text": "She has two childs and a dog.", "has_error": true, "expect": ["two children"]}
+{"id": "e16", "text": "I need to make my homework tonight.", "has_error": true, "expect": ["do my homework"]}
+{"id": "e17", "text": "He said me that he was very tired.", "has_error": true, "expect": ["he told me|he said to me|he said that"]}
+{"id": "e18", "text": "I have been to London two years ago.", "has_error": true, "expect": ["i went to london|i was in london"]}
+{"id": "c01", "text": "I moved to Ankara three years ago for work.", "has_error": false, "expect": []}
+{"id": "c02", "text": "My favorite hobby is playing basketball on weekends.", "has_error": false, "expect": []}
+{"id": "c03", "text": "I usually drink tea in the morning.", "has_error": false, "expect": []}
+{"id": "c04", "text": "Last night I watched a really interesting documentary.", "has_error": false, "expect": []}
+{"id": "c05", "text": "I've been studying English for two years.", "has_error": false, "expect": []}
+{"id": "c06", "text": "Could you recommend a good book for beginners?", "has_error": false, "expect": []}
+{"id": "c07", "text": "We are planning a trip to the mountains next month.", "has_error": false, "expect": []}
+{"id": "c08", "text": "She works at a hospital near my house.", "has_error": false, "expect": []}
