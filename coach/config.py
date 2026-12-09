@@ -41,6 +41,7 @@ class Profile:
     stt_model: str = "nova-3"
     tts_voice: str = "aura-2-thalia-en"
     max_history_turns: int = 6
+    warm_connections: bool = False  # open TLS connections early, on the learner's first partial transcript
 
 
 # baseline = the first working version; the others add one change at a time.
@@ -50,7 +51,8 @@ PROFILES["baseline"] = Profile(
 )
 PROFILES["stream_tts"] = replace(PROFILES["baseline"], name="stream_tts", stream_tts=True)
 PROFILES["low_reasoning"] = replace(PROFILES["stream_tts"], name="low_reasoning", reasoning_effort="low")
-PROFILES["improved"] = replace(PROFILES["low_reasoning"], name="improved", turn_detect="endpointing")
+PROFILES["endpointing"] = replace(PROFILES["low_reasoning"], name="endpointing", turn_detect="endpointing")
+PROFILES["improved"] = replace(PROFILES["endpointing"], name="improved", warm_connections=True)
 
 
 @dataclass(frozen=True)

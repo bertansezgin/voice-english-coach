@@ -80,6 +80,8 @@ class CoachSession:
         self._last_word_end: float | None = None
         self._queue: asyncio.Queue[Turn | None] = asyncio.Queue()
         self._tasks: list[asyncio.Task] = []
+        self._warm_task: asyncio.Task | None = None
+        self._turn_open = False  # learner has started speaking in the current turn
 
     # ---- lifecycle -------------------------------------------------------
     async def start(self) -> None:
@@ -129,6 +131,9 @@ class CoachSession:
 
     async def _stt_loop(self) -> None:
         async for ev in self.s.stt.events():
+            if ev.text and not self._turn_open:
+                self._turn_open = True
+                self._warm()  # the learner started a new turn
             if ev.kind == "partial":
                 if ev.text:
                     await self.send_json(
@@ -144,6 +149,15 @@ class CoachSession:
             elif ev.kind == "utterance_end":
                 self._end_turn()
 
+    def _warm(self) -> None:
+        if not self.profile.warm_connections:
+            return
+
+        async def go():
+            await asyncio.gather(self.s.llm.warm(), self.s.tts.warm(), return_exceptions=True)
+
+        self._warm_task = asyncio.create_task(go())
+
     def _end_turn(self) -> None:
         if not self._pending:
             return
@@ -151,6 +165,7 @@ class CoachSession:
         now = self.clock()
         end = self.wall_at(self._last_word_end) if self._last_word_end is not None else now
         self._pending, self._last_word_end = [], None
+        self._turn_open = False
         self._queue.put_nowait(Turn(user_text=text, speech_end=min(end, now), detected=now))
 
     # ---- LLM + TTS side ---------------------------------------------------

@@ -80,3 +80,15 @@ async def test_usage_is_summed():
     s, js, bs, summary = await run("improved", [(SEC, FINAL)], DELTAS)
     assert summary["llm_in"] == 100 and summary["llm_out"] == 20
     assert summary["stt_seconds"] == 2.0
+
+
+async def test_improved_warms_connections_once_per_turn():
+    partial = SttEvent(kind="partial", text="I go")
+    s, *_ = await run("improved", [(SEC // 2, partial), (SEC, FINAL)], DELTAS)
+    assert s.llm.warmed == 1 and s.tts.warmed == 1
+
+
+async def test_baseline_does_not_warm():
+    partial = SttEvent(kind="partial", text="I go")
+    s, *_ = await run("endpointing", [(SEC // 2, partial), (SEC, FINAL)], DELTAS)
+    assert s.llm.warmed == 0 and s.tts.warmed == 0

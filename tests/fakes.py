@@ -36,6 +36,10 @@ class FakeLLM:
         self.deltas = deltas
         self.last_usage = (0, 0)
         self.calls: list[list[dict]] = []
+        self.warmed = 0
+
+    async def warm(self):
+        self.warmed += 1
 
     async def stream(self, messages):
         self.calls.append(messages)
@@ -48,6 +52,10 @@ class FakeLLM:
 class FakeTTS:
     def __init__(self):
         self.texts: list[str] = []
+        self.warmed = 0
+
+    async def warm(self):
+        self.warmed += 1
 
     async def stream(self, text: str):
         self.texts.append(text)

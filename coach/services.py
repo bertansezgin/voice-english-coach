@@ -90,6 +90,10 @@ class GroqLLM:
         self._profile = profile
         self.last_usage: tuple[int, int] = (0, 0)
 
+    async def warm(self) -> None:
+        """Open the HTTPS connection before it is needed (free metadata call)."""
+        await self._client.models.list()
+
     async def stream(self, messages: list[dict]) -> AsyncIterator[str]:
         self.last_usage = (0, 0)
         resp = await self._client.chat.completions.create(
@@ -111,13 +115,21 @@ class GroqLLM:
 
 class DeepgramTTS:
     def __init__(self, key: str, profile: Profile) -> None:
-        self._client = httpx.AsyncClient(timeout=30, headers={"Authorization": f"Token {key}"})
+        self._client = httpx.AsyncClient(
+            timeout=30,
+            headers={"Authorization": f"Token {key}"},
+            limits=httpx.Limits(keepalive_expiry=60),
+        )
         self._params = {
             "model": profile.tts_voice,
             "encoding": "linear16",
             "sample_rate": TTS_SAMPLE_RATE,
             "container": "none",
         }
+
+    async def warm(self) -> None:
+        """Open the HTTPS connection before it is needed (free metadata call)."""
+        await self._client.get("https://api.deepgram.com/v1/projects")
 
     async def stream(self, text: str) -> AsyncIterator[bytes]:
         """Yield int16 PCM; every chunk has an even number of bytes."""
