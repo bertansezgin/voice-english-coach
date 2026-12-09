@@ -1,0 +1,564 @@
+baseline       e01 client=3303.1 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+baseline       e02 client=3069.6 ms  turns=1  'Small fix: "She doesn\'t like coffee very much." I see. Maybe'
+baseline       e03 client=2875.1 ms  turns=1  'Small fix: "I have been living in Istanbul for five years." '
+baseline       e04 client=3042.4 ms  turns=1  'Small fix: "He is taller than his brother." I see. Do you of'
+baseline       e05 client=3003.8 ms  turns=1  'Small fix: "I agree with you about that."  \nThanks for agree'
+baseline       e06 client=3054.8 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?"  \n'
+baseline       e07 client=2598.3 ms  turns=1  'Small fix: "I visited Paris last summer."  \nThat sounds exci'
+baseline       e08 client=2793.3 ms  turns=1  'Small fix: "There are many people in the park today." It\'s g'
+baseline       e09 client=2769.9 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick." S'
+baseline       e10 client=2960.0 ms  turns=1  'Small fix: "My sister works as an engineer in a big company.'
+baseline       e11 client=2648.0 ms  turns=1  'Small fix: "I look forward to meeting you next week." Great,'
+baseline       e12 client=3115.7 ms  turns=1  'Small fix: "We discussed the project yesterday." That sounds'
+baseline       e13 client=3512.0 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow." That '
+baseline       e14 client=3170.1 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+baseline       e15 client=3138.5 ms  turns=1  'Small fix: "She has two children and a dog." That sounds lik'
+baseline       e16 client=2898.8 ms  turns=1  'That sounds like a good plan. Do you have a specific deadlin'
+baseline       e17 client=3019.8 ms  turns=1  'Small fix: "He told me that he was very tired."  \nThat sound'
+baseline       e18 client=3019.7 ms  turns=1  'Small fix: "I was in London two years ago." Did you enjoy yo'
+baseline       c01 client=2892.3 ms  turns=1  'That sounds exciting. What do you like most about living in '
+baseline       c02 client=2657.9 ms  turns=1  'That sounds fun! Do you play on a team or just for fun?'
+baseline       c03 client=2711.6 ms  turns=1  'That sounds relaxing. Do you prefer black or green tea?'
+baseline       c04 client=2473.0 ms  turns=1  'That sounds great! What was the documentary about? Did it ch'
+baseline       c05 client=2604.7 ms  turns=1  "That's great! How do you usually practice your English?"
+baseline       c06 client=2877.3 ms  turns=1  'Sure! For beginners, I suggest “English Grammar in Use” by R'
+baseline       c07 client=3102.6 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+baseline       c08 client=2666.8 ms  turns=1  'That sounds convenient. Do you visit her often?'
+baseline       e01 client=3326.3 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+baseline       e02 client=2935.2 ms  turns=1  'Small fix: "She doesn\'t like coffee very much." Do you prefe'
+baseline       e03 client=3446.7 ms  turns=1  'Small fix: "I have been living in Istanbul for five years." '
+baseline       e04 client=2805.5 ms  turns=1  'Small fix: "He is taller than his brother." Good job. Do you'
+baseline       e05 client=3191.4 ms  turns=1  'Small fix: "I agree with you about that." Great, I\'m glad we'
+baseline       e06 client=3088.7 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+baseline       e07 client=2652.6 ms  turns=1  'Small fix: "I visited Paris last summer."  \nThat sounds exci'
+baseline       e08 client=2900.3 ms  turns=1  'Small fix: "There are many people in the park today." That s'
+baseline       e09 client=2936.9 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick." S'
+baseline       e10 client=3255.8 ms  turns=1  'Small fix: "My sister works as an engineer in a big company.'
+baseline       e11 client=2951.3 ms  turns=1  'Small fix: "I look forward to meeting you next week." Great,'
+baseline       e12 client=2914.5 ms  turns=1  'Small fix: We discussed the project yesterday. Great, how di'
+baseline       e13 client=2705.8 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow." Do yo'
+baseline       e14 client=2746.8 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+baseline       e15 client=2963.3 ms  turns=1  'Small fix: "She has two children and a dog." How old is the '
+baseline       e16 client=3027.9 ms  turns=1  'Small fix: "I need to do my homework tonight." That sounds l'
+baseline       e17 client=2697.8 ms  turns=1  'Small fix: "He told me that he was very tired." That sounds '
+baseline       e18 client=2658.8 ms  turns=1  'Small fix: "I was in London two years ago." That sounds like'
+baseline       c01 client=2928.3 ms  turns=1  'That sounds like a big change. What do you like most about l'
+baseline       c02 client=2801.0 ms  turns=1  'That sounds fun! Do you play on a team or just for fun?'
+baseline       c03 client=2802.7 ms  turns=1  'That sounds relaxing. Do you prefer black or green tea?'
+baseline       c04 client=2468.4 ms  turns=1  'That sounds great! What was the documentary about? Did it ch'
+baseline       c05 client=2842.1 ms  turns=1  "That's great! How do you usually practice your English?"
+baseline       c06 client=2973.6 ms  turns=1  'Sure! For beginners, I suggest “English Grammar in Use” by R'
+baseline       c07 client=2780.1 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+baseline       c08 client=2542.3 ms  turns=1  'That sounds convenient. Do you visit her often?'
+{
+  "profile": "baseline",
+  "settings": {
+    "turn_detect": "utterance_end",
+    "stream_tts": false,
+    "reasoning_effort": "medium",
+    "llm_model": "openai/gpt-oss-20b",
+    "endpointing_ms": 300,
+    "utterance_end_ms": 1000
+  },
+  "runs": 52,
+  "completed": 52,
+  "split_turns": 0,
+  "client_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 2907,
+    "p95": 3314,
+    "mean": 2910
+  },
+  "server_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 3033,
+    "p95": 3493,
+    "mean": 3030
+  },
+  "stt_wait_ms": {
+    "n": 52,
+    "p50": 1820,
+    "p95": 1938,
+    "mean": 1804
+  },
+  "llm_ttft_ms": {
+    "n": 52,
+    "p50": 537,
+    "p95": 836,
+    "mean": 553
+  },
+  "tts_ttfb_ms": {
+    "n": 52,
+    "p50": 680,
+    "p95": 797,
+    "mean": 645
+  },
+  "conversation_minutes": 10.82,
+  "cost_per_min_usd": {
+    "stt": 0.0048,
+    "llm": 0.00062,
+    "tts": 0.01463,
+    "total": 0.02006
+  },
+  "audio_path_eval": {
+    "n": 52,
+    "correction_accuracy": 0.9722222222222222,
+    "missed_or_wrong": [
+      "e16"
+    ],
+    "false_correction_rate": 0.0,
+    "false_corrections": [],
+    "overall_pass": 0.9807692307692307
+  },
+  "transcripts_differing": 8
+}
+stream_tts     e01 client=2784.8 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+stream_tts     e02 client=2867.6 ms  turns=1  'Small fix: "She doesn\'t like coffee very much." I see you pr'
+stream_tts     e03 client=2895.0 ms  turns=1  'Small fix: "I have been living in Istanbul for five years." '
+stream_tts     e04 client=2735.5 ms  turns=1  'Small fix: "He is taller than his brother." Great! How do yo'
+stream_tts     e05 client=2746.1 ms  turns=1  'Small fix: "I agree with you about that." Great! What part o'
+stream_tts     e06 client=3347.3 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+stream_tts     e07 client=3167.4 ms  turns=1  'Small fix: "I visited Paris last summer." That sounds exciti'
+stream_tts     e08 client=2905.4 ms  turns=1  'Small fix: "There are many people in the park today." That s'
+stream_tts     e09 client=3016.6 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick."  '
+stream_tts     e10 client=2854.3 ms  turns=1  'Small fix: "My sister works as an engineer in a big company.'
+stream_tts     e11 client=2741.6 ms  turns=1  'Small fix: "I look forward to meeting you next week." That s'
+stream_tts     e12 client=3097.8 ms  turns=1  'Small fix: "We discussed the project yesterday." Sounds like'
+stream_tts     e13 client=2703.1 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow." That '
+stream_tts     e14 client=2853.3 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+stream_tts     e15 client=2921.2 ms  turns=1  'Small fix: "She has two children and a dog." That sounds lik'
+stream_tts     e16 client=2773.3 ms  turns=1  'Small fix: "I need to do my homework tonight." Great, let\'s '
+stream_tts     e17 client=3460.7 ms  turns=1  'Small fix: "He told me that he was very tired." That sounds '
+stream_tts     e18 client=3113.3 ms  turns=1  'Small fix: "I went to London two years ago." That sounds gre'
+stream_tts     c01 client=2843.4 ms  turns=1  'That sounds like a big change. How do you find life in Ankar'
+stream_tts     c02 client=2765.1 ms  turns=1  'That sounds fun! Do you play with a team or just shoot hoops'
+stream_tts     c03 client=2741.3 ms  turns=1  'That sounds relaxing. Do you prefer black or green tea?'
+stream_tts     c04 client=2521.5 ms  turns=1  'That sounds great! What was the documentary about? Did you l'
+stream_tts     c05 client=2832.8 ms  turns=1  "That's great! How do you usually practice your English?"
+stream_tts     c06 client=3069.4 ms  turns=1  'Sure! For beginners, I suggest “English Grammar in Use” by R'
+stream_tts     c07 client=3282.9 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+stream_tts     c08 client=3124.0 ms  turns=1  'That sounds convenient. Do you visit the hospital often?'
+stream_tts     e01 client=3139.3 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+stream_tts     e02 client=3067.7 ms  turns=1  'Small fix: "She doesn\'t like coffee very much." I see. What '
+stream_tts     e03 client=2857.8 ms  turns=1  'Small fix: "I have been living in Istanbul for five years." '
+stream_tts     e04 client=2749.1 ms  turns=1  'Small fix: "He is taller than his brother."\n\nGreat! How do y'
+stream_tts     e05 client=2903.9 ms  turns=1  'Small fix: "I agree with you about that." That\'s great to he'
+stream_tts     e06 client=3094.2 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+stream_tts     e07 client=2963.2 ms  turns=1  'Small fix: "I visited Paris last summer." Great, how was the'
+stream_tts     e08 client=2745.2 ms  turns=1  'Small fix: "There are many people in the park today." That s'
+stream_tts     e09 client=2590.1 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick." T'
+stream_tts     e10 client=3964.7 ms  turns=1  'Small fix: "My sister works as an engineer in a big company.'
+stream_tts     e11 client=2984.8 ms  turns=1  'Small fix: "I look forward to meeting you next week." Great,'
+stream_tts     e12 client=3223.2 ms  turns=1  'Small fix: "We discussed the project yesterday." Great, what'
+stream_tts     e13 client=2868.6 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow." Sound'
+stream_tts     e14 client=2988.3 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+stream_tts     e15 client=2774.5 ms  turns=1  'Small fix: "She has two children and a dog." That sounds lik'
+stream_tts     e16 client=2839.5 ms  turns=1  'Small fix: "I need to do my homework tonight."  \nGot it. Do '
+stream_tts     e17 client=2821.2 ms  turns=1  'Small fix: "He told me that he was very tired."  \nThat sound'
+stream_tts     e18 client=2714.3 ms  turns=1  'Small fix: "I went to London two years ago." That sounds lik'
+stream_tts     c01 client=3081.7 ms  turns=1  'That sounds exciting! How do you like living in Ankara so fa'
+stream_tts     c02 client=2776.9 ms  turns=1  'That sounds fun. Do you play on a team or just for fun?'
+stream_tts     c03 client=2802.1 ms  turns=1  'That sounds relaxing. Do you prefer black or green tea?'
+stream_tts     c04 client=2609.2 ms  turns=1  'That sounds great! What was the documentary about?'
+stream_tts     c05 client=2735.8 ms  turns=1  "That's great! How do you usually practice? Do you prefer rea"
+stream_tts     c06 client=2638.3 ms  turns=1  'Sure! For beginners, I suggest “English Grammar in Use” by R'
+stream_tts     c07 client=2997.6 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+stream_tts     c08 client=2932.3 ms  turns=1  'That sounds convenient. Do you visit her often?'
+{
+  "profile": "stream_tts",
+  "settings": {
+    "turn_detect": "utterance_end",
+    "stream_tts": true,
+    "reasoning_effort": "medium",
+    "llm_model": "openai/gpt-oss-20b",
+    "endpointing_ms": 300,
+    "utterance_end_ms": 1000
+  },
+  "runs": 52,
+  "completed": 52,
+  "split_turns": 0,
+  "client_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 2863,
+    "p95": 3312,
+    "mean": 2924
+  },
+  "server_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 3000,
+    "p95": 3397,
+    "mean": 3042
+  },
+  "stt_wait_ms": {
+    "n": 52,
+    "p50": 1809,
+    "p95": 1935,
+    "mean": 1802
+  },
+  "llm_ttft_ms": {
+    "n": 52,
+    "p50": 589,
+    "p95": 730,
+    "mean": 556
+  },
+  "tts_ttfb_ms": {
+    "n": 52,
+    "p50": 710,
+    "p95": 805,
+    "mean": 672
+  },
+  "conversation_minutes": 10.68,
+  "cost_per_min_usd": {
+    "stt": 0.0048,
+    "llm": 0.00062,
+    "tts": 0.0149,
+    "total": 0.02032
+  },
+  "audio_path_eval": {
+    "n": 52,
+    "correction_accuracy": 1.0,
+    "missed_or_wrong": [],
+    "false_correction_rate": 0.0,
+    "false_corrections": [],
+    "overall_pass": 1.0
+  },
+  "transcripts_differing": 8
+}
+low_reasoning  e01 client=2624.0 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+low_reasoning  e02 client=2705.9 ms  turns=1  'Small fix: "She doesn\'t like coffee very much."  \nWhat kind '
+low_reasoning  e03 client=2960.3 ms  turns=1  'Small fix: "I have been living in Istanbul for five years."\n'
+low_reasoning  e04 client=2823.7 ms  turns=1  'Small fix: "He is taller than his brother."  \nThat sounds gr'
+low_reasoning  e05 client=2603.3 ms  turns=1  'Small fix: "I agree with you about that."  \nThat makes it cl'
+low_reasoning  e06 client=2620.8 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+low_reasoning  e07 client=2730.3 ms  turns=1  'Small fix: "I visited Paris last summer." That sounds better'
+low_reasoning  e08 client=2489.0 ms  turns=1  'Small fix: "There are many people in the park today."  \nIt s'
+low_reasoning  e09 client=2548.9 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick."  '
+low_reasoning  e10 client=2898.9 ms  turns=1  'Small fix: "My sister works as an engineer in the big compan'
+low_reasoning  e11 client=2770.3 ms  turns=1  'Small fix: "I look forward to meeting you next week."\n\nThat '
+low_reasoning  e12 client=2753.2 ms  turns=1  'Small fix: "We discussed the project yesterday."\n\nThat sound'
+low_reasoning  e13 client=2686.8 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow."  \nTha'
+low_reasoning  e14 client=2692.8 ms  turns=1  'Small fix: "I\'m interested in learning new languages."\n\nThat'
+low_reasoning  e15 client=2812.1 ms  turns=1  'Small fix: "She has two children and a dog." That sounds gre'
+low_reasoning  e16 client=2946.5 ms  turns=1  'Small fix: "I need to do my homework tonight."  \nDo you have'
+low_reasoning  e17 client=2639.1 ms  turns=1  'Small fix: "He told me that he was very tired."  \nThat sound'
+low_reasoning  e18 client=2851.0 ms  turns=1  'Small fix: "I went to London two years ago."\n\nThat sounds be'
+low_reasoning  c01 client=2585.2 ms  turns=1  'Nice! Ankara has a lot to offer. How do you find the city co'
+low_reasoning  c02 client=4409.0 ms  turns=1  'Nice! Basketball is a great way to stay active. Do you play '
+low_reasoning  c03 client=2956.4 ms  turns=1  'Nice! Do you prefer black tea or something with milk? What’s'
+low_reasoning  c04 client=2388.6 ms  turns=1  'That sounds great! What was the documentary about?'
+low_reasoning  c05 client=2481.1 ms  turns=1  'That’s great! How do you usually practice your English?'
+low_reasoning  c06 client=2587.4 ms  turns=1  'Sure! I’d suggest “English Grammar in Use” by Raymond Murphy'
+low_reasoning  c07 client=2811.5 ms  turns=1  'That sounds exciting! Which mountain range are you thinking '
+low_reasoning  c08 client=2607.7 ms  turns=1  'That sounds convenient. Do you visit the hospital often?'
+low_reasoning  e01 client=2703.7 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+low_reasoning  e02 client=2876.1 ms  turns=1  'Small fix: "She doesn\'t like coffee very much."\n\nThat sounds'
+low_reasoning  e03 client=2817.1 ms  turns=1  'Small fix: "I have been living in Istanbul for five years."\n'
+low_reasoning  e04 client=2829.1 ms  turns=1  'Small fix: "He is taller than his brother."  \nThat sounds go'
+low_reasoning  e05 client=2866.1 ms  turns=1  'Small fix: "I agree with you about that."  \nThat makes sense'
+low_reasoning  e06 client=2605.3 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+low_reasoning  e07 client=2671.6 ms  turns=1  'Small fix: "I visited Paris last summer."  \nThat sounds grea'
+low_reasoning  e08 client=3100.5 ms  turns=1  'Small fix: "There are many people in the park today."\n\nIt so'
+low_reasoning  e09 client=2949.9 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick." H'
+low_reasoning  e10 client=2945.4 ms  turns=1  'Small fix: "My sister works as an engineer in a big company.'
+low_reasoning  e11 client=2985.1 ms  turns=1  'Small fix: "I look forward to meeting you next week." That s'
+low_reasoning  e12 client=2732.7 ms  turns=1  'Small fix: "We discussed the project yesterday."\n\nThat sound'
+low_reasoning  e13 client=2574.6 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow."  \nTha'
+low_reasoning  e14 client=2578.5 ms  turns=1  'Small fix: "I\'m interested in learning new languages."\n\nThat'
+low_reasoning  e15 client=2535.3 ms  turns=1  'Small fix: "She has two children and a dog."  \nThat sounds g'
+low_reasoning  e16 client=2624.7 ms  turns=1  'Small fix: "I need to do my homework tonight."  \nThat sounds'
+low_reasoning  e17 client=2695.4 ms  turns=1  'Small fix: "He told me that he was very tired." That sounds '
+low_reasoning  e18 client=2698.8 ms  turns=1  'Small fix: "I went to London two years ago."\n\nThat sounds gr'
+low_reasoning  c01 client=2509.1 ms  turns=1  'Nice to hear you’re settled in Ankara. What’s your favorite '
+low_reasoning  c02 client=2515.9 ms  turns=1  'Nice! Do you play on a team or just shoot hoops with friends'
+low_reasoning  c03 client=2587.3 ms  turns=1  'That sounds relaxing. Do you prefer black tea or something h'
+low_reasoning  c04 client=2134.0 ms  turns=1  'That sounds great! What was the documentary about?'
+low_reasoning  c05 client=2538.4 ms  turns=1  'That’s great! How do you usually practice your English?'
+low_reasoning  c06 client=2678.1 ms  turns=1  'Sure! For beginners, I love “English Grammar in Use” by Raym'
+low_reasoning  c07 client=2899.7 ms  turns=1  'That sounds exciting! Which mountain range are you thinking '
+low_reasoning  c08 client=2673.4 ms  turns=1  'Nice! Do you visit the hospital often?'
+{
+  "profile": "low_reasoning",
+  "settings": {
+    "turn_detect": "utterance_end",
+    "stream_tts": true,
+    "reasoning_effort": "low",
+    "llm_model": "openai/gpt-oss-20b",
+    "endpointing_ms": 300,
+    "utterance_end_ms": 1000
+  },
+  "runs": 52,
+  "completed": 52,
+  "split_turns": 0,
+  "client_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 2694,
+    "p95": 2971,
+    "mean": 2737
+  },
+  "server_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 2817,
+    "p95": 3101,
+    "mean": 2860
+  },
+  "stt_wait_ms": {
+    "n": 52,
+    "p50": 1823,
+    "p95": 1958,
+    "mean": 1814
+  },
+  "llm_ttft_ms": {
+    "n": 52,
+    "p50": 389,
+    "p95": 507,
+    "mean": 369
+  },
+  "tts_ttfb_ms": {
+    "n": 52,
+    "p50": 673,
+    "p95": 815,
+    "mean": 664
+  },
+  "conversation_minutes": 10.7,
+  "cost_per_min_usd": {
+    "stt": 0.0048,
+    "llm": 0.0003,
+    "tts": 0.01535,
+    "total": 0.02046
+  },
+  "audio_path_eval": {
+    "n": 52,
+    "correction_accuracy": 1.0,
+    "missed_or_wrong": [],
+    "false_correction_rate": 0.0,
+    "false_corrections": [],
+    "overall_pass": 1.0
+  },
+  "transcripts_differing": 8
+}
+endpointing    e01 client=1700.7 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+endpointing    e02 client=1869.2 ms  turns=1  'Small fix: "She doesn\'t like coffee very much."  \nDo you pre'
+endpointing    e03 client=2135.8 ms  turns=1  'Small fix: "I have been living in Istanbul for five years." '
+endpointing    e04 client=1871.9 ms  turns=1  'Small fix: "He is taller than his brother."  \nThat sounds gr'
+endpointing    e05 client=1980.4 ms  turns=1  'Small fix: "I agree with you about that."  \nThat’s a good po'
+endpointing    e06 client=1680.8 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+endpointing    e07 client=1717.7 ms  turns=1  'Small fix: "I visited Paris last summer." That sounds great!'
+endpointing    e08 client=1901.8 ms  turns=1  'Small fix: "There are many people in the park today."\n\nIt so'
+endpointing    e09 client=1839.2 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick."  '
+endpointing    e10 client=1846.0 ms  turns=1  'Small fix: "My sister works as an engineer in the big compan'
+endpointing    e11 client=1359.9 ms  turns=1  'Small fix: "I look forward to meeting you next week." That s'
+endpointing    e12 client=1610.0 ms  turns=1  'Small fix: "We discussed the project yesterday."  \nThat soun'
+endpointing    e13 client=1911.0 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow." That '
+endpointing    e14 client=1739.7 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+endpointing    e15 client=1680.2 ms  turns=1  'Small fix: "She has two children and a dog."  \nDo you enjoy '
+endpointing    e16 client=1792.2 ms  turns=1  'Small fix: "I need to do my homework tonight."\n\nThat sounds '
+endpointing    e17 client=1736.2 ms  turns=1  'Small fix: "He told me that he was very tired."  \nThat sound'
+endpointing    e18 client=1603.1 ms  turns=1  'Small fix: "I went to London two years ago."  \nThat sounds n'
+endpointing    c01 client=1877.4 ms  turns=1  'Nice to hear you’re settled in Ankara. How do you like the c'
+endpointing    c02 client=1619.2 ms  turns=1  'That sounds fun! Do you play on a team or just shoot hoops w'
+endpointing    c03 client=1835.3 ms  turns=1  'That sounds relaxing. Do you add milk or honey to your tea?'
+endpointing    c04 client=2345.0 ms  turns=1  'That sounds great! What was the documentary about?'
+endpointing    c05 client=1788.6 ms  turns=1  'Great progress! How do you usually practice your English eac'
+endpointing    c06 client=1827.3 ms  turns=1  'Sure! I’d suggest “English for Everyone: Beginner” by DK. It'
+endpointing    c07 client=1884.4 ms  turns=1  'That sounds exciting! Which mountain range are you thinking '
+endpointing    c08 client=1814.1 ms  turns=1  'That sounds convenient. Do you visit the hospital often?'
+endpointing    e01 client=2079.5 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+endpointing    e02 client=1886.6 ms  turns=1  'Small fix: "She doesn\'t like coffee very much."  \nDo you pre'
+server error: HTTPStatusError: Server error '503 Service Unavailable' for url 'https://api.deepgram.com/v1/speak?model=aura-2-thalia-en&encoding=linear16&sample_rate=24000&container=none'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503
+endpointing    e03 client=None ms  turns=0  ''
+endpointing    e04 client=1836.6 ms  turns=1  'Small fix: "He is taller than his brother."\n\nThat sounds gre'
+endpointing    e05 client=2042.4 ms  turns=1  'Small fix: "I agree with you about that."  \nThat makes sense'
+endpointing    e06 client=2467.0 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+endpointing    e07 client=1496.1 ms  turns=1  'Small fix: "I visited Paris last summer." That sounds great!'
+endpointing    e08 client=1772.9 ms  turns=1  'Small fix: "There are many people in the park today."  \nIt s'
+endpointing    e09 client=1549.4 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick."  '
+endpointing    e10 client=1574.5 ms  turns=1  'Small fix: "My sister works as an engineer in the big compan'
+endpointing    e11 client=1287.0 ms  turns=1  'Small fix: "I look forward to meeting you next week."  \nThat'
+endpointing    e12 client=1632.0 ms  turns=1  'Small fix: "We discussed the project yesterday."\n\nThat sound'
+endpointing    e13 client=2270.3 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow."\n\nSoun'
+endpointing    e14 client=1665.9 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+endpointing    e15 client=1723.8 ms  turns=1  'Small fix: "She has two children and a dog." That sounds lik'
+endpointing    e16 client=1864.7 ms  turns=1  'Small fix: "I need to do my homework tonight."  \nThat sounds'
+endpointing    e17 client=1931.9 ms  turns=1  'Small fix: "He told me that he was very tired." I can imagin'
+endpointing    e18 client=1934.3 ms  turns=1  'Small fix: "I went to London two years ago." That sounds bet'
+endpointing    c01 client=1868.0 ms  turns=1  'Nice to hear you settled in Ankara. How do you like the city'
+endpointing    c02 client=1824.6 ms  turns=1  'Nice! Basketball is a great way to stay active. Do you play '
+endpointing    c03 client=1788.7 ms  turns=1  'That sounds like a nice routine. Do you prefer black tea or '
+endpointing    c04 client=2111.5 ms  turns=1  'That sounds great! What was the documentary about?'
+endpointing    c05 client=1566.2 ms  turns=1  "That's great! How do you usually practice your English?"
+endpointing    c06 client=1578.2 ms  turns=1  'Sure! I’d suggest “English for Everyone: Beginner” by DK. It'
+endpointing    c07 client=1866.3 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+endpointing    c08 client=1635.3 ms  turns=1  'That sounds convenient. Do you visit the hospital often?'
+{
+  "profile": "endpointing",
+  "settings": {
+    "turn_detect": "endpointing",
+    "stream_tts": true,
+    "reasoning_effort": "low",
+    "llm_model": "openai/gpt-oss-20b",
+    "endpointing_ms": 300,
+    "utterance_end_ms": 1000
+  },
+  "runs": 52,
+  "completed": 51,
+  "split_turns": 0,
+  "client_voice_to_voice_ms": {
+    "n": 51,
+    "p50": 1825,
+    "p95": 2203,
+    "mean": 1808
+  },
+  "server_voice_to_voice_ms": {
+    "n": 51,
+    "p50": 1922,
+    "p95": 2383,
+    "mean": 1928
+  },
+  "stt_wait_ms": {
+    "n": 51,
+    "p50": 818,
+    "p95": 1029,
+    "mean": 850
+  },
+  "llm_ttft_ms": {
+    "n": 51,
+    "p50": 408,
+    "p95": 552,
+    "mean": 382
+  },
+  "tts_ttfb_ms": {
+    "n": 51,
+    "p50": 726,
+    "p95": 860,
+    "mean": 684
+  },
+  "conversation_minutes": 9.63,
+  "cost_per_min_usd": {
+    "stt": 0.0048,
+    "llm": 0.00034,
+    "tts": 0.01669,
+    "total": 0.02183
+  },
+  "audio_path_eval": {
+    "n": 51,
+    "correction_accuracy": 1.0,
+    "missed_or_wrong": [],
+    "false_correction_rate": 0.0,
+    "false_corrections": [],
+    "overall_pass": 1.0
+  },
+  "transcripts_differing": 8
+}
+improved       e01 client=1281.0 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+improved       e02 client=1277.9 ms  turns=1  'Small fix: "She doesn\'t like coffee very much."  \nWhat kind '
+improved       e03 client=1326.5 ms  turns=1  'Small fix: "I have been living in Istanbul for five years."\n'
+improved       e04 client=1276.7 ms  turns=1  'Small fix: "He is taller than his brother."  \nThat sounds gr'
+improved       e05 client=2643.4 ms  turns=1  'Small fix: "I agree with you about that."  \nThat makes it cl'
+improved       e06 client=1415.2 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+improved       e07 client=1220.6 ms  turns=1  'Small fix: "I visited Paris last summer." That sounds great!'
+improved       e08 client=1399.0 ms  turns=1  'Small fix: "There are many people in the park today."  \nIt s'
+improved       e09 client=1327.6 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick."  '
+improved       e10 client=1059.1 ms  turns=1  'Small fix: "My sister works as an engineer in the big compan'
+improved       e11 client=1250.6 ms  turns=1  'Small fix: "I look forward to meeting you next week."  \nThat'
+improved       e12 client=1328.7 ms  turns=1  'Small fix: "We discussed the project yesterday." That sounds'
+improved       e13 client=1450.2 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow."\n\nSoun'
+improved       e14 client=1203.6 ms  turns=1  'Small fix: "I\'m interested in learning new languages."  \nTha'
+improved       e15 client=1993.7 ms  turns=1  'Small fix: "She has two children and a dog."  \nThat sounds g'
+improved       e16 client=1169.4 ms  turns=1  'Small fix: "I need to do my homework tonight."\n\nGood plan! H'
+improved       e17 client=1291.9 ms  turns=1  'Small fix: "He told me that he was very tired."  \nThat sound'
+improved       e18 client=1075.7 ms  turns=1  'Small fix: "I went to London two years ago."\n\nThat sounds be'
+improved       c01 client=1328.8 ms  turns=1  'That’s great! How do you find living in Ankara compared to y'
+improved       c02 client=1875.8 ms  turns=1  'That sounds fun! Do you play on a team or just shoot hoops w'
+improved       c03 client=1320.5 ms  turns=1  'That sounds relaxing. Do you prefer it hot or iced?'
+improved       c04 client=2089.8 ms  turns=1  'That sounds great! What was the documentary about?'
+improved       c05 client=1166.7 ms  turns=1  'That’s great! How do you usually practice your speaking skil'
+improved       c06 client=1339.3 ms  turns=1  'Sure! I’d suggest “English Grammar in Use” by Raymond Murphy'
+improved       c07 client=1437.9 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+improved       c08 client=1271.0 ms  turns=1  'That sounds convenient. Do you visit the hospital often?'
+improved       e01 client=1228.0 ms  turns=1  'Small fix: "Yesterday, I went to the cinema with my friends.'
+improved       e02 client=2147.9 ms  turns=1  'Small fix: "She doesn\'t like coffee very much."\n\nDo you pref'
+improved       e03 client=1566.0 ms  turns=1  'Small fix: "I have been living in Istanbul for five years."\n'
+improved       e04 client=1238.6 ms  turns=1  'Small fix: "He is taller than his brother."  \nThat sounds go'
+improved       e05 client=1094.4 ms  turns=1  'Small fix: "I agree with you about that."  \nThat’s a great p'
+improved       e06 client=1282.8 ms  turns=1  'Small fix: "Can you explain the rules of the game to me?" Su'
+improved       e07 client=1195.3 ms  turns=1  'Small fix: "I visited Paris last summer." That sounds great!'
+improved       e08 client=1201.6 ms  turns=1  'Small fix: "There are many people in the park today."\n\nIt so'
+improved       e09 client=1159.8 ms  turns=1  'Small fix: "I didn\'t go to work today because I was sick."  '
+improved       e10 client=1331.7 ms  turns=1  'Small fix: "My sister works as an engineer in the big compan'
+improved       e11 client=1558.0 ms  turns=1  'Small fix: "I look forward to meeting you next week." That’s'
+improved       e12 client=1260.0 ms  turns=1  'Small fix: "We discussed the project yesterday." That sounds'
+improved       e13 client=1396.8 ms  turns=1  'Small fix: "If I have time, I will call you tomorrow."\n\nSoun'
+improved       e14 client=1228.1 ms  turns=1  'Small fix: "I\'m interested in learning new languages." That\''
+improved       e15 client=1446.6 ms  turns=1  'Small fix: "She has two children and a dog."  \nThat sounds l'
+improved       e16 client=1252.1 ms  turns=1  'Small fix: "I need to do my homework tonight."  \nWhat part o'
+improved       e17 client=1378.6 ms  turns=1  'Small fix: "He told me that he was very tired."  \nThat sound'
+improved       e18 client=1545.4 ms  turns=1  'Small fix: "I went to London two years ago."  \nWhat did you '
+improved       c01 client=1294.3 ms  turns=1  'Nice! How do you find living in Ankara compared to your prev'
+improved       c02 client=1269.9 ms  turns=1  'That sounds fun! Do you play on a team or just shoot hoops w'
+improved       c03 client=1068.4 ms  turns=1  'Nice! Do you prefer black tea or green tea? What’s your favo'
+improved       c04 client=1841.2 ms  turns=1  'That sounds fascinating. What was the documentary about?'
+improved       c05 client=1269.0 ms  turns=1  "That's great! How do you usually practice your English?"
+improved       c06 client=1321.6 ms  turns=1  'Sure! I’d suggest “English Grammar in Use” by Raymond Murphy'
+improved       c07 client=1678.6 ms  turns=1  'That sounds exciting! What kind of activities are you hoping'
+improved       c08 client=1354.6 ms  turns=1  'That sounds convenient. Do you often visit the hospital?'
+{
+  "profile": "improved",
+  "settings": {
+    "turn_detect": "endpointing",
+    "stream_tts": true,
+    "reasoning_effort": "low",
+    "llm_model": "openai/gpt-oss-20b",
+    "endpointing_ms": 300,
+    "utterance_end_ms": 1000
+  },
+  "runs": 52,
+  "completed": 52,
+  "split_turns": 0,
+  "client_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 1307,
+    "p95": 2037,
+    "mean": 1393
+  },
+  "server_voice_to_voice_ms": {
+    "n": 52,
+    "p50": 1428,
+    "p95": 2196,
+    "mean": 1513
+  },
+  "stt_wait_ms": {
+    "n": 52,
+    "p50": 832,
+    "p95": 1508,
+    "mean": 910
+  },
+  "llm_ttft_ms": {
+    "n": 52,
+    "p50": 336,
+    "p95": 450,
+    "mean": 333
+  },
+  "tts_ttfb_ms": {
+    "n": 52,
+    "p50": 244,
+    "p95": 331,
+    "mean": 257
+  },
+  "conversation_minutes": 9.33,
+  "cost_per_min_usd": {
+    "stt": 0.0048,
+    "llm": 0.00034,
+    "tts": 0.01724,
+    "total": 0.02238
+  },
+  "audio_path_eval": {
+    "n": 52,
+    "correction_accuracy": 1.0,
+    "missed_or_wrong": [],
+    "false_correction_rate": 0.0,
+    "false_corrections": [],
+    "overall_pass": 1.0
+  },
+  "transcripts_differing": 8
+}

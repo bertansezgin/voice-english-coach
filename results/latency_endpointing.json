@@ -1,0 +1,2638 @@
+{
+  "aggregate": {
+    "profile": "endpointing",
+    "settings": {
+      "turn_detect": "endpointing",
+      "stream_tts": true,
+      "reasoning_effort": "low",
+      "llm_model": "openai/gpt-oss-20b",
+      "endpointing_ms": 300,
+      "utterance_end_ms": 1000
+    },
+    "runs": 52,
+    "completed": 51,
+    "split_turns": 0,
+    "client_voice_to_voice_ms": {
+      "n": 51,
+      "p50": 1825,
+      "p95": 2203,
+      "mean": 1808
+    },
+    "server_voice_to_voice_ms": {
+      "n": 51,
+      "p50": 1922,
+      "p95": 2383,
+      "mean": 1928
+    },
+    "stt_wait_ms": {
+      "n": 51,
+      "p50": 818,
+      "p95": 1029,
+      "mean": 850
+    },
+    "llm_ttft_ms": {
+      "n": 51,
+      "p50": 408,
+      "p95": 552,
+      "mean": 382
+    },
+    "tts_ttfb_ms": {
+      "n": 51,
+      "p50": 726,
+      "p95": 860,
+      "mean": 684
+    },
+    "conversation_minutes": 9.63,
+    "cost_per_min_usd": {
+      "stt": 0.0048,
+      "llm": 0.00034,
+      "tts": 0.01669,
+      "total": 0.02183
+    },
+    "audio_path_eval": {
+      "n": 51,
+      "correction_accuracy": 1.0,
+      "missed_or_wrong": [],
+      "false_correction_rate": 0.0,
+      "false_corrections": [],
+      "overall_pass": 1.0
+    },
+    "transcripts_differing": 8
+  },
+  "rows": [
+    {
+      "client_v2v_ms": 1700.7,
+      "speech_s": 3.12,
+      "turn": {
+        "user_text": "Yesterday, I go to the cinema with my friends.",
+        "coach_text": "Small fix: \"Yesterday, I went to the cinema with my friends.\" That sounds great! What movie did you all watch?",
+        "stt_wait_ms": 878.4,
+        "llm_ttft_ms": 240.0,
+        "llm_total_ms": 279.2,
+        "tts_ttfb_ms": 742.7,
+        "voice_to_voice_ms": 1880.4,
+        "coach_audio_s": 6.96,
+        "llm_in": 219,
+        "llm_out": 88,
+        "tts_chars": 108
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.64,
+        "llm_in": 219,
+        "llm_out": 88,
+        "tts_chars": 108,
+        "turns": [
+          {
+            "user_text": "Yesterday, I go to the cinema with my friends.",
+            "coach_text": "Small fix: \"Yesterday, I went to the cinema with my friends.\" That sounds great! What movie did you all watch?",
+            "stt_wait_ms": 878.4,
+            "llm_ttft_ms": 240.0,
+            "llm_total_ms": 279.2,
+            "tts_ttfb_ms": 742.7,
+            "voice_to_voice_ms": 1880.4,
+            "coach_audio_s": 6.96,
+            "llm_in": 219,
+            "llm_out": 88,
+            "tts_chars": 108
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004785416666666666,
+          "tts": 0.022499999999999996,
+          "total": 0.02777854166666666
+        },
+        "wall_seconds": 9.148
+      },
+      "id": "e01",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1869.2,
+      "speech_s": 2.56,
+      "turn": {
+        "user_text": "She don't like coffee very much.",
+        "coach_text": "Small fix: \"She doesn't like coffee very much.\"  \nDo you prefer tea or something else?",
+        "stt_wait_ms": 888.8,
+        "llm_ttft_ms": 421.9,
+        "llm_total_ms": 447.3,
+        "tts_ttfb_ms": 725.6,
+        "voice_to_voice_ms": 2048.9,
+        "coach_audio_s": 4.96,
+        "llm_in": 215,
+        "llm_out": 59,
+        "tts_chars": 83
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.94,
+        "llm_in": 215,
+        "llm_out": 59,
+        "tts_chars": 83,
+        "turns": [
+          {
+            "user_text": "She don't like coffee very much.",
+            "coach_text": "Small fix: \"She doesn't like coffee very much.\"  \nDo you prefer tea or something else?",
+            "stt_wait_ms": 888.8,
+            "llm_ttft_ms": 421.9,
+            "llm_total_ms": 447.3,
+            "tts_ttfb_ms": 725.6,
+            "voice_to_voice_ms": 2048.9,
+            "coach_audio_s": 4.96,
+            "llm_in": 215,
+            "llm_out": 59,
+            "tts_chars": 83
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004996253602305475,
+          "tts": 0.021527377521613832,
+          "total": 0.026827002881844378
+        },
+        "wall_seconds": 7.256
+      },
+      "id": "e02",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 2135.8,
+      "speech_s": 3.36,
+      "turn": {
+        "user_text": "I am living in Istanbul since five years.",
+        "coach_text": "Small fix: \"I have been living in Istanbul for five years.\"  \nThat sounds great! How do you find living in Istanbul compared to other cities?",
+        "stt_wait_ms": 1070.7,
+        "llm_ttft_ms": 421.6,
+        "llm_total_ms": 433.0,
+        "tts_ttfb_ms": 902.1,
+        "voice_to_voice_ms": 2395.5,
+        "coach_audio_s": 9.4,
+        "llm_in": 217,
+        "llm_out": 60,
+        "tts_chars": 137
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 10.74,
+        "llm_in": 217,
+        "llm_out": 60,
+        "tts_chars": 137,
+        "turns": [
+          {
+            "user_text": "I am living in Istanbul since five years.",
+            "coach_text": "Small fix: \"I have been living in Istanbul for five years.\"  \nThat sounds great! How do you find living in Istanbul compared to other cities?",
+            "stt_wait_ms": 1070.7,
+            "llm_ttft_ms": 421.6,
+            "llm_total_ms": 433.0,
+            "tts_ttfb_ms": 902.1,
+            "voice_to_voice_ms": 2395.5,
+            "coach_audio_s": 9.4,
+            "llm_in": 217,
+            "llm_out": 60,
+            "tts_chars": 137
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0003267597765363129,
+          "tts": 0.022960893854748605,
+          "total": 0.028087653631284914
+        },
+        "wall_seconds": 11.038
+      },
+      "id": "e03",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1871.9,
+      "speech_s": 1.89,
+      "turn": {
+        "user_text": "He is more taller than his brother.",
+        "coach_text": "Small fix: \"He is taller than his brother.\"  \nThat sounds great! How do you usually compare heights with friends?",
+        "stt_wait_ms": 755.3,
+        "llm_ttft_ms": 454.2,
+        "llm_total_ms": 477.6,
+        "tts_ttfb_ms": 715.4,
+        "voice_to_voice_ms": 1931.6,
+        "coach_audio_s": 6.92,
+        "llm_in": 216,
+        "llm_out": 65,
+        "tts_chars": 109
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.9,
+        "llm_in": 216,
+        "llm_out": 65,
+        "tts_chars": 109,
+        "turns": [
+          {
+            "user_text": "He is more taller than his brother.",
+            "coach_text": "Small fix: \"He is taller than his brother.\"  \nThat sounds great! How do you usually compare heights with friends?",
+            "stt_wait_ms": 755.3,
+            "llm_ttft_ms": 454.2,
+            "llm_total_ms": 477.6,
+            "tts_ttfb_ms": 715.4,
+            "voice_to_voice_ms": 1931.6,
+            "coach_audio_s": 6.92,
+            "llm_in": 216,
+            "llm_out": 65,
+            "tts_chars": 109
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004566075949367088,
+          "tts": 0.02483544303797468,
+          "total": 0.030092050632911385
+        },
+        "wall_seconds": 8.2
+      },
+      "id": "e04",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1980.4,
+      "speech_s": 1.96,
+      "turn": {
+        "user_text": "I am agree with you about that.",
+        "coach_text": "Small fix: \"I agree with you about that.\"  \nThat\u2019s a good point. What else do you think about this topic?",
+        "stt_wait_ms": 757.6,
+        "llm_ttft_ms": 534.7,
+        "llm_total_ms": 568.0,
+        "tts_ttfb_ms": 736.6,
+        "voice_to_voice_ms": 2040.2,
+        "coach_audio_s": 5.64,
+        "llm_in": 216,
+        "llm_out": 78,
+        "tts_chars": 101
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.0,
+        "llm_in": 216,
+        "llm_out": 78,
+        "tts_chars": 101,
+        "turns": [
+          {
+            "user_text": "I am agree with you about that.",
+            "coach_text": "Small fix: \"I agree with you about that.\"  \nThat\u2019s a good point. What else do you think about this topic?",
+            "stt_wait_ms": 757.6,
+            "llm_ttft_ms": 534.7,
+            "llm_total_ms": 568.0,
+            "tts_ttfb_ms": 736.6,
+            "voice_to_voice_ms": 2040.2,
+            "coach_audio_s": 5.64,
+            "llm_in": 216,
+            "llm_out": 78,
+            "tts_chars": 101
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005554285714285714,
+          "tts": 0.025971428571428572,
+          "total": 0.03132685714285714
+        },
+        "wall_seconds": 7.266
+      },
+      "id": "e05",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1680.8,
+      "speech_s": 3.48,
+      "turn": {
+        "user_text": "Can you explain me the rules of the game?",
+        "coach_text": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game starts with a deck of cards, and players take turns drawing and playing cards to build sets. Each round ends when all cards are used. Do you want to try a quick demo?",
+        "stt_wait_ms": 831.9,
+        "llm_ttft_ms": 230.3,
+        "llm_total_ms": 302.0,
+        "tts_ttfb_ms": 740.9,
+        "voice_to_voice_ms": 1820.5,
+        "coach_audio_s": 15.52,
+        "llm_in": 218,
+        "llm_out": 122,
+        "tts_chars": 236
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 12.92,
+        "llm_in": 218,
+        "llm_out": 122,
+        "tts_chars": 236,
+        "turns": [
+          {
+            "user_text": "Can you explain me the rules of the game?",
+            "coach_text": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game starts with a deck of cards, and players take turns drawing and playing cards to build sets. Each round ends when all cards are used. Do you want to try a quick demo?",
+            "stt_wait_ms": 831.9,
+            "llm_ttft_ms": 230.3,
+            "llm_total_ms": 302.0,
+            "tts_ttfb_ms": 740.9,
+            "voice_to_voice_ms": 1820.5,
+            "coach_audio_s": 15.52,
+            "llm_in": 218,
+            "llm_out": 122,
+            "tts_chars": 236
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.004799999999999999,
+          "llm": 0.0003760681114551084,
+          "tts": 0.03287925696594427,
+          "total": 0.03805532507739938
+        },
+        "wall_seconds": 13.182
+      },
+      "id": "e06",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1717.7,
+      "speech_s": 3.04,
+      "turn": {
+        "user_text": "I have visited Paris last summer.",
+        "coach_text": "Small fix: \"I visited Paris last summer.\" That sounds great! What was your favorite part of the trip?",
+        "stt_wait_ms": 816.9,
+        "llm_ttft_ms": 246.6,
+        "llm_total_ms": 270.1,
+        "tts_ttfb_ms": 744.4,
+        "voice_to_voice_ms": 1817.5,
+        "coach_audio_s": 6.6,
+        "llm_in": 215,
+        "llm_out": 75,
+        "tts_chars": 99
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.56,
+        "llm_in": 215,
+        "llm_out": 75,
+        "tts_chars": 99,
+        "turns": [
+          {
+            "user_text": "I have visited Paris last summer.",
+            "coach_text": "Small fix: \"I visited Paris last summer.\" That sounds great! What was your favorite part of the trip?",
+            "stt_wait_ms": 816.9,
+            "llm_ttft_ms": 246.6,
+            "llm_total_ms": 270.1,
+            "tts_ttfb_ms": 744.4,
+            "voice_to_voice_ms": 1817.5,
+            "coach_audio_s": 6.6,
+            "llm_in": 215,
+            "llm_out": 75,
+            "tts_chars": 99
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00044544392523364486,
+          "tts": 0.020817757009345794,
+          "total": 0.02606320093457944
+        },
+        "wall_seconds": 8.864
+      },
+      "id": "e07",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1901.8,
+      "speech_s": 2.17,
+      "turn": {
+        "user_text": "There's many people in the park today.",
+        "coach_text": "Small fix: \"There are many people in the park today.\"\n\nIt sounds like a busy day. Do you enjoy visiting parks when they\u2019re full?",
+        "stt_wait_ms": 745.0,
+        "llm_ttft_ms": 415.8,
+        "llm_total_ms": 475.3,
+        "tts_ttfb_ms": 745.4,
+        "voice_to_voice_ms": 1921.6,
+        "coach_audio_s": 7.16,
+        "llm_in": 216,
+        "llm_out": 89,
+        "tts_chars": 125
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.96,
+        "llm_in": 216,
+        "llm_out": 89,
+        "tts_chars": 125,
+        "turns": [
+          {
+            "user_text": "There's many people in the park today.",
+            "coach_text": "Small fix: \"There are many people in the park today.\"\n\nIt sounds like a busy day. Do you enjoy visiting parks when they\u2019re full?",
+            "stt_wait_ms": 745.0,
+            "llm_ttft_ms": 415.8,
+            "llm_total_ms": 475.3,
+            "tts_ttfb_ms": 745.4,
+            "voice_to_voice_ms": 1921.6,
+            "coach_audio_s": 7.16,
+            "llm_in": 216,
+            "llm_out": 89,
+            "tts_chars": 125
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005182914572864322,
+          "tts": 0.028266331658291458,
+          "total": 0.03358462311557789
+        },
+        "wall_seconds": 8.246
+      },
+      "id": "e08",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1839.2,
+      "speech_s": 2.56,
+      "turn": {
+        "user_text": "I didn't went to work today because I was sick.",
+        "coach_text": "Small fix: \"I didn't go to work today because I was sick.\"  \nSorry you weren't feeling well. How are you feeling now?",
+        "stt_wait_ms": 730.8,
+        "llm_ttft_ms": 402.7,
+        "llm_total_ms": 434.6,
+        "tts_ttfb_ms": 790.2,
+        "voice_to_voice_ms": 1939.0,
+        "coach_audio_s": 6.8,
+        "llm_in": 219,
+        "llm_out": 75,
+        "tts_chars": 113
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.12,
+        "llm_in": 219,
+        "llm_out": 75,
+        "tts_chars": 113,
+        "turns": [
+          {
+            "user_text": "I didn't went to work today because I was sick.",
+            "coach_text": "Small fix: \"I didn't go to work today because I was sick.\"  \nSorry you weren't feeling well. How are you feeling now?",
+            "stt_wait_ms": 730.8,
+            "llm_ttft_ms": 402.7,
+            "llm_total_ms": 434.6,
+            "tts_ttfb_ms": 790.2,
+            "voice_to_voice_ms": 1939.0,
+            "coach_audio_s": 6.8,
+            "llm_in": 219,
+            "llm_out": 75,
+            "tts_chars": 113
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00047460591133004925,
+          "tts": 0.02504926108374384,
+          "total": 0.030323866995073893
+        },
+        "wall_seconds": 8.39
+      },
+      "id": "e09",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1846.0,
+      "speech_s": 3.94,
+      "turn": {
+        "user_text": "My sister works as a engineer in the big company.",
+        "coach_text": "Small fix: \"My sister works as an engineer in the big company.\"  \nThat sounds great! What kind of projects does she work on?",
+        "stt_wait_ms": 770.3,
+        "llm_ttft_ms": 415.9,
+        "llm_total_ms": 448.4,
+        "tts_ttfb_ms": 756.1,
+        "voice_to_voice_ms": 1965.8,
+        "coach_audio_s": 7.52,
+        "llm_in": 219,
+        "llm_out": 102,
+        "tts_chars": 120
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 9.82,
+        "llm_in": 219,
+        "llm_out": 102,
+        "tts_chars": 120,
+        "turns": [
+          {
+            "user_text": "My sister works as a engineer in the big company.",
+            "coach_text": "Small fix: \"My sister works as an engineer in the big company.\"  \nThat sounds great! What kind of projects does she work on?",
+            "stt_wait_ms": 770.3,
+            "llm_ttft_ms": 415.9,
+            "llm_total_ms": 448.4,
+            "tts_ttfb_ms": 756.1,
+            "voice_to_voice_ms": 1965.8,
+            "coach_audio_s": 7.52,
+            "llm_in": 219,
+            "llm_out": 102,
+            "tts_chars": 120
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00045183299389002035,
+          "tts": 0.021995926680244398,
+          "total": 0.027247759674134415
+        },
+        "wall_seconds": 10.083
+      },
+      "id": "e10",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1359.9,
+      "speech_s": 2.0,
+      "turn": {
+        "user_text": "I look forward to meet you next week.",
+        "coach_text": "Small fix: \"I look forward to meeting you next week.\" That sounds great. How are you planning to spend your weekend before then?",
+        "stt_wait_ms": 613.5,
+        "llm_ttft_ms": 232.8,
+        "llm_total_ms": 270.4,
+        "tts_ttfb_ms": 519.0,
+        "voice_to_voice_ms": 1379.7,
+        "coach_audio_s": 7.44,
+        "llm_in": 217,
+        "llm_out": 71,
+        "tts_chars": 126
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 5.9,
+        "llm_in": 217,
+        "llm_out": 71,
+        "tts_chars": 126,
+        "turns": [
+          {
+            "user_text": "I look forward to meet you next week.",
+            "coach_text": "Small fix: \"I look forward to meeting you next week.\" That sounds great. How are you planning to spend your weekend before then?",
+            "stt_wait_ms": 613.5,
+            "llm_ttft_ms": 232.8,
+            "llm_total_ms": 270.4,
+            "tts_ttfb_ms": 519.0,
+            "voice_to_voice_ms": 1379.7,
+            "coach_audio_s": 7.44,
+            "llm_in": 217,
+            "llm_out": 71,
+            "tts_chars": 126
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0006350847457627118,
+          "tts": 0.03844067796610169,
+          "total": 0.043875762711864406
+        },
+        "wall_seconds": 6.207
+      },
+      "id": "e11",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1610.0,
+      "speech_s": 2.33,
+      "turn": {
+        "user_text": "We discussed about the project yesterday.",
+        "coach_text": "Small fix: \"We discussed the project yesterday.\"  \nThat sounds great. How did the discussion go?",
+        "stt_wait_ms": 810.6,
+        "llm_ttft_ms": 394.2,
+        "llm_total_ms": 413.7,
+        "tts_ttfb_ms": 499.6,
+        "voice_to_voice_ms": 1710.6,
+        "coach_audio_s": 6.68,
+        "llm_in": 215,
+        "llm_out": 62,
+        "tts_chars": 92
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.26,
+        "llm_in": 215,
+        "llm_out": 62,
+        "tts_chars": 92,
+        "turns": [
+          {
+            "user_text": "We discussed about the project yesterday.",
+            "coach_text": "Small fix: \"We discussed the project yesterday.\"  \nThat sounds great. How did the discussion go?",
+            "stt_wait_ms": 810.6,
+            "llm_ttft_ms": 394.2,
+            "llm_total_ms": 413.7,
+            "tts_ttfb_ms": 499.6,
+            "voice_to_voice_ms": 1710.6,
+            "coach_audio_s": 6.68,
+            "llm_in": 215,
+            "llm_out": 62,
+            "tts_chars": 92
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005642492012779552,
+          "tts": 0.02645367412140575,
+          "total": 0.031817923322683704
+        },
+        "wall_seconds": 6.549
+      },
+      "id": "e12",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1911.0,
+      "speech_s": 3.21,
+      "turn": {
+        "user_text": "If I will have time, I will call you tomorrow.",
+        "coach_text": "Small fix: \"If I have time, I will call you tomorrow.\" That sounds natural. Do you have a preferred time to talk?",
+        "stt_wait_ms": 819.3,
+        "llm_ttft_ms": 442.8,
+        "llm_total_ms": 484.7,
+        "tts_ttfb_ms": 727.7,
+        "voice_to_voice_ms": 2010.6,
+        "coach_audio_s": 6.92,
+        "llm_in": 220,
+        "llm_out": 95,
+        "tts_chars": 111
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.78,
+        "llm_in": 220,
+        "llm_out": 95,
+        "tts_chars": 111,
+        "turns": [
+          {
+            "user_text": "If I will have time, I will call you tomorrow.",
+            "coach_text": "Small fix: \"If I have time, I will call you tomorrow.\" That sounds natural. Do you have a preferred time to talk?",
+            "stt_wait_ms": 819.3,
+            "llm_ttft_ms": 442.8,
+            "llm_total_ms": 484.7,
+            "tts_ttfb_ms": 727.7,
+            "voice_to_voice_ms": 2010.6,
+            "coach_audio_s": 6.92,
+            "llm_in": 220,
+            "llm_out": 95,
+            "tts_chars": 111
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004892938496583144,
+          "tts": 0.022756264236902052,
+          "total": 0.028045558086560368
+        },
+        "wall_seconds": 9.012
+      },
+      "id": "e13",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1739.7,
+      "speech_s": 2.91,
+      "turn": {
+        "user_text": "I'm interesting in learning new languages.",
+        "coach_text": "Small fix: \"I'm interested in learning new languages.\" That's great! Which language are you thinking about starting with?",
+        "stt_wait_ms": 891.2,
+        "llm_ttft_ms": 326.2,
+        "llm_total_ms": 352.2,
+        "tts_ttfb_ms": 710.8,
+        "voice_to_voice_ms": 1939.4,
+        "coach_audio_s": 7.2,
+        "llm_in": 215,
+        "llm_out": 76,
+        "tts_chars": 119
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.44,
+        "llm_in": 215,
+        "llm_out": 76,
+        "tts_chars": 119,
+        "turns": [
+          {
+            "user_text": "I'm interesting in learning new languages.",
+            "coach_text": "Small fix: \"I'm interested in learning new languages.\" That's great! Which language are you thinking about starting with?",
+            "stt_wait_ms": 891.2,
+            "llm_ttft_ms": 326.2,
+            "llm_total_ms": 352.2,
+            "tts_ttfb_ms": 710.8,
+            "voice_to_voice_ms": 1939.4,
+            "coach_audio_s": 7.2,
+            "llm_in": 215,
+            "llm_out": 76,
+            "tts_chars": 119
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004543364928909953,
+          "tts": 0.02537914691943128,
+          "total": 0.030633483412322273
+        },
+        "wall_seconds": 8.766
+      },
+      "id": "e14",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1680.2,
+      "speech_s": 3.07,
+      "turn": {
+        "user_text": "She has two childs and a dog.",
+        "coach_text": "Small fix: \"She has two children and a dog.\"  \nDo you enjoy spending time with your family and pet?",
+        "stt_wait_ms": 779.6,
+        "llm_ttft_ms": 380.0,
+        "llm_total_ms": 405.4,
+        "tts_ttfb_ms": 626.6,
+        "voice_to_voice_ms": 1800.1,
+        "coach_audio_s": 6.0,
+        "llm_in": 216,
+        "llm_out": 66,
+        "tts_chars": 96
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.66,
+        "llm_in": 216,
+        "llm_out": 66,
+        "tts_chars": 96,
+        "turns": [
+          {
+            "user_text": "She has two childs and a dog.",
+            "coach_text": "Small fix: \"She has two children and a dog.\"  \nDo you enjoy spending time with your family and pet?",
+            "stt_wait_ms": 779.6,
+            "llm_ttft_ms": 380.0,
+            "llm_total_ms": 405.4,
+            "tts_ttfb_ms": 626.6,
+            "voice_to_voice_ms": 1800.1,
+            "coach_audio_s": 6.0,
+            "llm_in": 216,
+            "llm_out": 66,
+            "tts_chars": 96
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.000473733681462141,
+          "tts": 0.022558746736292424,
+          "total": 0.027832480417754567
+        },
+        "wall_seconds": 7.926
+      },
+      "id": "e15",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1792.2,
+      "speech_s": 2.45,
+      "turn": {
+        "user_text": "I need to make my homework tonight.",
+        "coach_text": "Small fix: \"I need to do my homework tonight.\"\n\nThat sounds good. How do you usually plan your study time?",
+        "stt_wait_ms": 805.7,
+        "llm_ttft_ms": 463.1,
+        "llm_total_ms": 476.2,
+        "tts_ttfb_ms": 656.0,
+        "voice_to_voice_ms": 1931.9,
+        "coach_audio_s": 6.8,
+        "llm_in": 216,
+        "llm_out": 59,
+        "tts_chars": 103
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.78,
+        "llm_in": 216,
+        "llm_out": 59,
+        "tts_chars": 103,
+        "turns": [
+          {
+            "user_text": "I need to make my homework tonight.",
+            "coach_text": "Small fix: \"I need to do my homework tonight.\"\n\nThat sounds good. How do you usually plan your study time?",
+            "stt_wait_ms": 805.7,
+            "llm_ttft_ms": 463.1,
+            "llm_total_ms": 476.2,
+            "tts_ttfb_ms": 656.0,
+            "voice_to_voice_ms": 1931.9,
+            "coach_audio_s": 6.8,
+            "llm_in": 216,
+            "llm_out": 59,
+            "tts_chars": 103
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004469922879177377,
+          "tts": 0.02383033419023136,
+          "total": 0.029077326478149097
+        },
+        "wall_seconds": 8.008
+      },
+      "id": "e16",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1736.2,
+      "speech_s": 3.01,
+      "turn": {
+        "user_text": "He said me that he was very tired.",
+        "coach_text": "Small fix: \"He told me that he was very tired.\"  \nThat sounds natural. How do you usually respond when someone says they're tired?",
+        "stt_wait_ms": 730.7,
+        "llm_ttft_ms": 465.5,
+        "llm_total_ms": 516.1,
+        "tts_ttfb_ms": 665.4,
+        "voice_to_voice_ms": 1875.9,
+        "coach_audio_s": 7.88,
+        "llm_in": 217,
+        "llm_out": 70,
+        "tts_chars": 126
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.74,
+        "llm_in": 217,
+        "llm_out": 70,
+        "tts_chars": 126,
+        "turns": [
+          {
+            "user_text": "He said me that he was very tired.",
+            "coach_text": "Small fix: \"He told me that he was very tired.\"  \nThat sounds natural. How do you usually respond when someone says they're tired?",
+            "stt_wait_ms": 730.7,
+            "llm_ttft_ms": 465.5,
+            "llm_total_ms": 516.1,
+            "tts_ttfb_ms": 665.4,
+            "voice_to_voice_ms": 1875.9,
+            "coach_audio_s": 7.88,
+            "llm_in": 217,
+            "llm_out": 70,
+            "tts_chars": 126
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00042624713958810067,
+          "tts": 0.02594965675057208,
+          "total": 0.031175903890160183
+        },
+        "wall_seconds": 8.952
+      },
+      "id": "e17",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1603.1,
+      "speech_s": 2.8,
+      "turn": {
+        "user_text": "I have been to London two years ago.",
+        "coach_text": "Small fix: \"I went to London two years ago.\"  \nThat sounds natural. What did you enjoy most about London?",
+        "stt_wait_ms": 808.6,
+        "llm_ttft_ms": 321.9,
+        "llm_total_ms": 374.8,
+        "tts_ttfb_ms": 641.3,
+        "voice_to_voice_ms": 1782.7,
+        "coach_audio_s": 7.2,
+        "llm_in": 217,
+        "llm_out": 78,
+        "tts_chars": 101
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.28,
+        "llm_in": 217,
+        "llm_out": 78,
+        "tts_chars": 101,
+        "turns": [
+          {
+            "user_text": "I have been to London two years ago.",
+            "coach_text": "Small fix: \"I went to London two years ago.\"  \nThat sounds natural. What did you enjoy most about London?",
+            "stt_wait_ms": 808.6,
+            "llm_ttft_ms": 321.9,
+            "llm_total_ms": 374.8,
+            "tts_ttfb_ms": 641.3,
+            "voice_to_voice_ms": 1782.7,
+            "coach_audio_s": 7.2,
+            "llm_in": 217,
+            "llm_out": 78,
+            "tts_chars": 101
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00047079710144927537,
+          "tts": 0.021956521739130437,
+          "total": 0.027227318840579714
+        },
+        "wall_seconds": 8.503
+      },
+      "id": "e18",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1877.4,
+      "speech_s": 3.68,
+      "turn": {
+        "user_text": "I moved to Ankara three years ago for work.",
+        "coach_text": "Nice to hear you\u2019re settled in Ankara. How do you like the city\u2019s food scene?",
+        "stt_wait_ms": 731.1,
+        "llm_ttft_ms": 446.8,
+        "llm_total_ms": 470.7,
+        "tts_ttfb_ms": 783.3,
+        "voice_to_voice_ms": 1977.1,
+        "coach_audio_s": 3.56,
+        "llm_in": 218,
+        "llm_out": 32,
+        "tts_chars": 76
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.48,
+        "llm_in": 218,
+        "llm_out": 32,
+        "tts_chars": 76,
+        "turns": [
+          {
+            "user_text": "I moved to Ankara three years ago for work.",
+            "coach_text": "Nice to hear you\u2019re settled in Ankara. How do you like the city\u2019s food scene?",
+            "stt_wait_ms": 731.1,
+            "llm_ttft_ms": 446.8,
+            "llm_total_ms": 470.7,
+            "tts_ttfb_ms": 783.3,
+            "voice_to_voice_ms": 1977.1,
+            "coach_audio_s": 3.56,
+            "llm_in": 218,
+            "llm_out": 32,
+            "tts_chars": 76
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00038967914438502676,
+          "tts": 0.018288770053475935,
+          "total": 0.023478449197860962
+        },
+        "wall_seconds": 7.749
+      },
+      "id": "c01",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1619.2,
+      "speech_s": 3.84,
+      "turn": {
+        "user_text": "My favorite hobby is playing basketball on weekends.",
+        "coach_text": "That sounds fun! Do you play on a team or just shoot hoops with friends?",
+        "stt_wait_ms": 976.0,
+        "llm_ttft_ms": 187.0,
+        "llm_total_ms": 204.9,
+        "tts_ttfb_ms": 713.0,
+        "voice_to_voice_ms": 1879.1,
+        "coach_audio_s": 3.48,
+        "llm_in": 217,
+        "llm_out": 30,
+        "tts_chars": 71
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.68,
+        "llm_in": 217,
+        "llm_out": 30,
+        "tts_chars": 71,
+        "turns": [
+          {
+            "user_text": "My favorite hobby is playing basketball on weekends.",
+            "coach_text": "That sounds fun! Do you play on a team or just shoot hoops with friends?",
+            "stt_wait_ms": 976.0,
+            "llm_ttft_ms": 187.0,
+            "llm_total_ms": 204.9,
+            "tts_ttfb_ms": 713.0,
+            "voice_to_voice_ms": 1879.1,
+            "coach_audio_s": 3.48,
+            "llm_in": 217,
+            "llm_out": 30,
+            "tts_chars": 71
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00037257812499999997,
+          "tts": 0.016640624999999996,
+          "total": 0.021813203124999996
+        },
+        "wall_seconds": 7.975
+      },
+      "id": "c02",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1835.3,
+      "speech_s": 2.31,
+      "turn": {
+        "user_text": "I usually drink tea in the morning.",
+        "coach_text": "That sounds relaxing. Do you add milk or honey to your tea?",
+        "stt_wait_ms": 720.0,
+        "llm_ttft_ms": 385.7,
+        "llm_total_ms": 400.9,
+        "tts_ttfb_ms": 725.8,
+        "voice_to_voice_ms": 1834.9,
+        "coach_audio_s": 3.92,
+        "llm_in": 216,
+        "llm_out": 27,
+        "tts_chars": 58
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.24,
+        "llm_in": 216,
+        "llm_out": 27,
+        "tts_chars": 58,
+        "turns": [
+          {
+            "user_text": "I usually drink tea in the morning.",
+            "coach_text": "That sounds relaxing. Do you add milk or honey to your tea?",
+            "stt_wait_ms": 720.0,
+            "llm_ttft_ms": 385.7,
+            "llm_total_ms": 400.9,
+            "tts_ttfb_ms": 725.8,
+            "voice_to_voice_ms": 1834.9,
+            "coach_audio_s": 3.92,
+            "llm_in": 216,
+            "llm_out": 27,
+            "tts_chars": 58
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00044653846153846154,
+          "tts": 0.01673076923076923,
+          "total": 0.02197730769230769
+        },
+        "wall_seconds": 6.544
+      },
+      "id": "c03",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 2345.0,
+      "speech_s": 4.64,
+      "turn": {
+        "user_text": "Last night, I watched a really interesting documentary.",
+        "coach_text": "That sounds great! What was the documentary about?",
+        "stt_wait_ms": 1585.8,
+        "llm_ttft_ms": 189.0,
+        "llm_total_ms": 204.4,
+        "tts_ttfb_ms": 742.3,
+        "voice_to_voice_ms": 2524.6,
+        "coach_audio_s": 3.32,
+        "llm_in": 218,
+        "llm_out": 62,
+        "tts_chars": 49
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.78,
+        "llm_in": 218,
+        "llm_out": 62,
+        "tts_chars": 49,
+        "turns": [
+          {
+            "user_text": "Last night, I watched a really interesting documentary.",
+            "coach_text": "That sounds great! What was the documentary about?",
+            "stt_wait_ms": 1585.8,
+            "llm_ttft_ms": 189.0,
+            "llm_total_ms": 204.4,
+            "tts_ttfb_ms": 742.3,
+            "voice_to_voice_ms": 2524.6,
+            "coach_audio_s": 3.32,
+            "llm_in": 218,
+            "llm_out": 62,
+            "tts_chars": 49
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004057858769931664,
+          "tts": 0.010045558086560366,
+          "total": 0.01525134396355353
+        },
+        "wall_seconds": 9.049
+      },
+      "id": "c04",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1788.6,
+      "speech_s": 3.44,
+      "turn": {
+        "user_text": "I've been studying English for two years.",
+        "coach_text": "Great progress! How do you usually practice your English each week?",
+        "stt_wait_ms": 986.9,
+        "llm_ttft_ms": 272.1,
+        "llm_total_ms": 287.6,
+        "tts_ttfb_ms": 786.0,
+        "voice_to_voice_ms": 2048.2,
+        "coach_audio_s": 3.88,
+        "llm_in": 216,
+        "llm_out": 62,
+        "tts_chars": 66
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.24,
+        "llm_in": 216,
+        "llm_out": 62,
+        "tts_chars": 66,
+        "turns": [
+          {
+            "user_text": "I've been studying English for two years.",
+            "coach_text": "Great progress! How do you usually practice your English each week?",
+            "stt_wait_ms": 986.9,
+            "llm_ttft_ms": 272.1,
+            "llm_total_ms": 287.6,
+            "tts_ttfb_ms": 786.0,
+            "voice_to_voice_ms": 2048.2,
+            "coach_audio_s": 3.88,
+            "llm_in": 216,
+            "llm_out": 62,
+            "tts_chars": 66
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004892817679558011,
+          "tts": 0.016408839779005525,
+          "total": 0.021698121546961324
+        },
+        "wall_seconds": 7.616
+      },
+      "id": "c05",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1827.3,
+      "speech_s": 2.64,
+      "turn": {
+        "user_text": "Could you recommend a good book for beginners?",
+        "coach_text": "Sure! I\u2019d suggest \u201cEnglish for Everyone: Beginner\u201d by DK. It\u2019s clear and full of practice. Have you tried any beginner books before?",
+        "stt_wait_ms": 799.5,
+        "llm_ttft_ms": 370.2,
+        "llm_total_ms": 399.1,
+        "tts_ttfb_ms": 746.4,
+        "voice_to_voice_ms": 1927.0,
+        "coach_audio_s": 8.0,
+        "llm_in": 217,
+        "llm_out": 44,
+        "tts_chars": 130
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.62,
+        "llm_in": 217,
+        "llm_out": 44,
+        "tts_chars": 130,
+        "turns": [
+          {
+            "user_text": "Could you recommend a good book for beginners?",
+            "coach_text": "Sure! I\u2019d suggest \u201cEnglish for Everyone: Beginner\u201d by DK. It\u2019s clear and full of practice. Have you tried any beginner books before?",
+            "stt_wait_ms": 799.5,
+            "llm_ttft_ms": 370.2,
+            "llm_total_ms": 399.1,
+            "tts_ttfb_ms": 746.4,
+            "voice_to_voice_ms": 1927.0,
+            "coach_audio_s": 8.0,
+            "llm_in": 217,
+            "llm_out": 44,
+            "tts_chars": 130
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.000367030162412993,
+          "tts": 0.027146171693735496,
+          "total": 0.03231320185614849
+        },
+        "wall_seconds": 8.864
+      },
+      "id": "c06",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1884.4,
+      "speech_s": 2.89,
+      "turn": {
+        "user_text": "We are planning a trip to the mountains next month.",
+        "coach_text": "That sounds exciting! Which mountain range are you thinking about? Have you chosen a particular trail or activity for the trip?",
+        "stt_wait_ms": 853.5,
+        "llm_ttft_ms": 223.8,
+        "llm_total_ms": 251.5,
+        "tts_ttfb_ms": 740.6,
+        "voice_to_voice_ms": 1824.1,
+        "coach_audio_s": 6.68,
+        "llm_in": 219,
+        "llm_out": 76,
+        "tts_chars": 125
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.3,
+        "llm_in": 219,
+        "llm_out": 76,
+        "tts_chars": 125,
+        "turns": [
+          {
+            "user_text": "We are planning a trip to the mountains next month.",
+            "coach_text": "That sounds exciting! Which mountain range are you thinking about? Have you chosen a particular trail or activity for the trip?",
+            "stt_wait_ms": 853.5,
+            "llm_ttft_ms": 223.8,
+            "llm_total_ms": 251.5,
+            "tts_ttfb_ms": 740.6,
+            "voice_to_voice_ms": 1824.1,
+            "coach_audio_s": 6.68,
+            "llm_in": 219,
+            "llm_out": 76,
+            "tts_chars": 125
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00046691566265060245,
+          "tts": 0.027108433734939756,
+          "total": 0.03237534939759036
+        },
+        "wall_seconds": 8.587
+      },
+      "id": "c07",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 1814.1,
+      "speech_s": 2.64,
+      "turn": {
+        "user_text": "She works at a hospital near my house.",
+        "coach_text": "That sounds convenient. Do you visit the hospital often?",
+        "stt_wait_ms": 893.1,
+        "llm_ttft_ms": 385.8,
+        "llm_total_ms": 398.7,
+        "tts_ttfb_ms": 710.4,
+        "voice_to_voice_ms": 1993.9,
+        "coach_audio_s": 3.84,
+        "llm_in": 217,
+        "llm_out": 42,
+        "tts_chars": 55
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.46,
+        "llm_in": 217,
+        "llm_out": 42,
+        "tts_chars": 55,
+        "turns": [
+          {
+            "user_text": "She works at a hospital near my house.",
+            "coach_text": "That sounds convenient. Do you visit the hospital often?",
+            "stt_wait_ms": 893.1,
+            "llm_ttft_ms": 385.8,
+            "llm_total_ms": 398.7,
+            "tts_ttfb_ms": 710.4,
+            "voice_to_voice_ms": 1993.9,
+            "coach_audio_s": 3.84,
+            "llm_in": 217,
+            "llm_out": 42,
+            "tts_chars": 55
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.004799999999999999,
+          "llm": 0.0004830650154798762,
+          "tts": 0.015325077399380806,
+          "total": 0.02060814241486068
+        },
+        "wall_seconds": 6.754
+      },
+      "id": "c08",
+      "repeat": 0
+    },
+    {
+      "client_v2v_ms": 2079.5,
+      "speech_s": 3.12,
+      "turn": {
+        "user_text": "Yesterday, I go to the cinema with my friends.",
+        "coach_text": "Small fix: \"Yesterday, I went to the cinema with my friends.\" That sounds great! What movie did you all watch?",
+        "stt_wait_ms": 963.2,
+        "llm_ttft_ms": 498.5,
+        "llm_total_ms": 526.6,
+        "tts_ttfb_ms": 771.9,
+        "voice_to_voice_ms": 2259.2,
+        "coach_audio_s": 7.8,
+        "llm_in": 219,
+        "llm_out": 74,
+        "tts_chars": 108
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 10.7,
+        "llm_in": 219,
+        "llm_out": 74,
+        "tts_chars": 108,
+        "turns": [
+          {
+            "user_text": "Yesterday, I go to the cinema with my friends.",
+            "coach_text": "Small fix: \"Yesterday, I went to the cinema with my friends.\" That sounds great! What movie did you all watch?",
+            "stt_wait_ms": 963.2,
+            "llm_ttft_ms": 498.5,
+            "llm_total_ms": 526.6,
+            "tts_ttfb_ms": 771.9,
+            "voice_to_voice_ms": 2259.2,
+            "coach_audio_s": 7.8,
+            "llm_in": 219,
+            "llm_out": 74,
+            "tts_chars": 108
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00035814953271028044,
+          "tts": 0.018168224299065422,
+          "total": 0.0233263738317757
+        },
+        "wall_seconds": 10.997
+      },
+      "id": "e01",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1886.6,
+      "speech_s": 2.56,
+      "turn": {
+        "user_text": "She don't like coffee very much.",
+        "coach_text": "Small fix: \"She doesn't like coffee very much.\"  \nDo you prefer tea or something else?",
+        "stt_wait_ms": 873.9,
+        "llm_ttft_ms": 443.9,
+        "llm_total_ms": 489.2,
+        "tts_ttfb_ms": 709.9,
+        "voice_to_voice_ms": 2066.1,
+        "coach_audio_s": 5.96,
+        "llm_in": 215,
+        "llm_out": 46,
+        "tts_chars": 83
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.56,
+        "llm_in": 215,
+        "llm_out": 46,
+        "tts_chars": 83,
+        "turns": [
+          {
+            "user_text": "She don't like coffee very much.",
+            "coach_text": "Small fix: \"She doesn't like coffee very much.\"  \nDo you prefer tea or something else?",
+            "stt_wait_ms": 873.9,
+            "llm_ttft_ms": 443.9,
+            "llm_total_ms": 489.2,
+            "tts_ttfb_ms": 709.9,
+            "voice_to_voice_ms": 2066.1,
+            "coach_audio_s": 5.96,
+            "llm_in": 215,
+            "llm_out": 46,
+            "tts_chars": 83
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00042150793650793647,
+          "tts": 0.019761904761904762,
+          "total": 0.024983412698412696
+        },
+        "wall_seconds": 7.827
+      },
+      "id": "e02",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": null,
+      "speech_s": 3.36,
+      "turn": {},
+      "turns": 0,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 25.02,
+        "llm_in": 0,
+        "llm_out": 0,
+        "tts_chars": 0,
+        "turns": [],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0,
+          "tts": 0.0,
+          "total": 0.0048
+        },
+        "wall_seconds": 25.359
+      },
+      "id": "e03",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1836.6,
+      "speech_s": 1.89,
+      "turn": {
+        "user_text": "He is more taller than his brother.",
+        "coach_text": "Small fix: \"He is taller than his brother.\"\n\nThat sounds great! Do you often compare heights with family members?",
+        "stt_wait_ms": 742.1,
+        "llm_ttft_ms": 409.2,
+        "llm_total_ms": 438.6,
+        "tts_ttfb_ms": 734.3,
+        "voice_to_voice_ms": 1896.3,
+        "coach_audio_s": 6.92,
+        "llm_in": 216,
+        "llm_out": 65,
+        "tts_chars": 110
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.82,
+        "llm_in": 216,
+        "llm_out": 65,
+        "tts_chars": 110,
+        "turns": [
+          {
+            "user_text": "He is more taller than his brother.",
+            "coach_text": "Small fix: \"He is taller than his brother.\"\n\nThat sounds great! Do you often compare heights with family members?",
+            "stt_wait_ms": 742.1,
+            "llm_ttft_ms": 409.2,
+            "llm_total_ms": 438.6,
+            "tts_ttfb_ms": 734.3,
+            "voice_to_voice_ms": 1896.3,
+            "coach_audio_s": 6.92,
+            "llm_in": 216,
+            "llm_out": 65,
+            "tts_chars": 110
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00046127877237851664,
+          "tts": 0.025319693094629156,
+          "total": 0.030580971867007672
+        },
+        "wall_seconds": 8.163
+      },
+      "id": "e04",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 2042.4,
+      "speech_s": 1.96,
+      "turn": {
+        "user_text": "I am agree with you about that.",
+        "coach_text": "Small fix: \"I agree with you about that.\"  \nThat makes sense. What part of the topic do you find most interesting?",
+        "stt_wait_ms": 842.7,
+        "llm_ttft_ms": 453.3,
+        "llm_total_ms": 486.4,
+        "tts_ttfb_ms": 794.6,
+        "voice_to_voice_ms": 2102.2,
+        "coach_audio_s": 7.12,
+        "llm_in": 216,
+        "llm_out": 69,
+        "tts_chars": 110
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.8,
+        "llm_in": 216,
+        "llm_out": 69,
+        "tts_chars": 110,
+        "turns": [
+          {
+            "user_text": "I am agree with you about that.",
+            "coach_text": "Small fix: \"I agree with you about that.\"  \nThat makes sense. What part of the topic do you find most interesting?",
+            "stt_wait_ms": 842.7,
+            "llm_ttft_ms": 453.3,
+            "llm_total_ms": 486.4,
+            "tts_ttfb_ms": 794.6,
+            "voice_to_voice_ms": 2102.2,
+            "coach_audio_s": 7.12,
+            "llm_in": 216,
+            "llm_out": 69,
+            "tts_chars": 110
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00047353846153846155,
+          "tts": 0.025384615384615384,
+          "total": 0.030658153846153845
+        },
+        "wall_seconds": 8.049
+      },
+      "id": "e05",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 2467.0,
+      "speech_s": 3.48,
+      "turn": {
+        "user_text": "Can you explain me the rules of the game?",
+        "coach_text": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game is about matching colors and shapes. You take turns placing tiles and try to create a line of five. Do you want to try a quick demo?",
+        "stt_wait_ms": 972.8,
+        "llm_ttft_ms": 569.4,
+        "llm_total_ms": 716.3,
+        "tts_ttfb_ms": 1021.4,
+        "voice_to_voice_ms": 2606.7,
+        "coach_audio_s": 12.04,
+        "llm_in": 218,
+        "llm_out": 118,
+        "tts_chars": 202
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 13.08,
+        "llm_in": 218,
+        "llm_out": 118,
+        "tts_chars": 202,
+        "turns": [
+          {
+            "user_text": "Can you explain me the rules of the game?",
+            "coach_text": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game is about matching colors and shapes. You take turns placing tiles and try to create a line of five. Do you want to try a quick demo?",
+            "stt_wait_ms": 972.8,
+            "llm_ttft_ms": 569.4,
+            "llm_total_ms": 716.3,
+            "tts_ttfb_ms": 1021.4,
+            "voice_to_voice_ms": 2606.7,
+            "coach_audio_s": 12.04,
+            "llm_in": 218,
+            "llm_out": 118,
+            "tts_chars": 202
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00036486238532110096,
+          "tts": 0.02779816513761468,
+          "total": 0.03296302752293578
+        },
+        "wall_seconds": 13.368
+      },
+      "id": "e06",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1496.1,
+      "speech_s": 3.04,
+      "turn": {
+        "user_text": "I have visited Paris last summer.",
+        "coach_text": "Small fix: \"I visited Paris last summer.\" That sounds great! What was your favorite part of the trip?",
+        "stt_wait_ms": 806.8,
+        "llm_ttft_ms": 254.3,
+        "llm_total_ms": 305.9,
+        "tts_ttfb_ms": 523.1,
+        "voice_to_voice_ms": 1595.9,
+        "coach_audio_s": 6.48,
+        "llm_in": 215,
+        "llm_out": 75,
+        "tts_chars": 99
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.88,
+        "llm_in": 215,
+        "llm_out": 75,
+        "tts_chars": 99,
+        "turns": [
+          {
+            "user_text": "I have visited Paris last summer.",
+            "coach_text": "Small fix: \"I visited Paris last summer.\" That sounds great! What was your favorite part of the trip?",
+            "stt_wait_ms": 806.8,
+            "llm_ttft_ms": 254.3,
+            "llm_total_ms": 305.9,
+            "tts_ttfb_ms": 523.1,
+            "voice_to_voice_ms": 1595.9,
+            "coach_audio_s": 6.48,
+            "llm_in": 215,
+            "llm_out": 75,
+            "tts_chars": 99
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005542151162790698,
+          "tts": 0.025901162790697676,
+          "total": 0.031255377906976745
+        },
+        "wall_seconds": 7.335
+      },
+      "id": "e07",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1772.9,
+      "speech_s": 2.17,
+      "turn": {
+        "user_text": "There's many people in the park today.",
+        "coach_text": "Small fix: \"There are many people in the park today.\"  \nIt sounds lively! Do you enjoy visiting parks often?",
+        "stt_wait_ms": 803.5,
+        "llm_ttft_ms": 482.3,
+        "llm_total_ms": 509.2,
+        "tts_ttfb_ms": 493.2,
+        "voice_to_voice_ms": 1792.6,
+        "coach_audio_s": 6.6,
+        "llm_in": 216,
+        "llm_out": 82,
+        "tts_chars": 104
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.22,
+        "llm_in": 216,
+        "llm_out": 82,
+        "tts_chars": 104,
+        "turns": [
+          {
+            "user_text": "There's many people in the park today.",
+            "coach_text": "Small fix: \"There are many people in the park today.\"  \nIt sounds lively! Do you enjoy visiting parks often?",
+            "stt_wait_ms": 803.5,
+            "llm_ttft_ms": 482.3,
+            "llm_total_ms": 509.2,
+            "tts_ttfb_ms": 493.2,
+            "voice_to_voice_ms": 1792.6,
+            "coach_audio_s": 6.6,
+            "llm_in": 216,
+            "llm_out": 82,
+            "tts_chars": 104
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0006389710610932477,
+          "tts": 0.03009646302250804,
+          "total": 0.03553543408360129
+        },
+        "wall_seconds": 6.55
+      },
+      "id": "e08",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1549.4,
+      "speech_s": 2.56,
+      "turn": {
+        "user_text": "I didn't went to work today because I was sick.",
+        "coach_text": "Small fix: \"I didn't go to work today because I was sick.\"  \nThat sounds good. How did you feel after resting?",
+        "stt_wait_ms": 639.2,
+        "llm_ttft_ms": 407.6,
+        "llm_total_ms": 450.2,
+        "tts_ttfb_ms": 502.6,
+        "voice_to_voice_ms": 1568.9,
+        "coach_audio_s": 6.84,
+        "llm_in": 219,
+        "llm_out": 57,
+        "tts_chars": 106
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.52,
+        "llm_in": 219,
+        "llm_out": 57,
+        "tts_chars": 106,
+        "turns": [
+          {
+            "user_text": "I didn't went to work today because I was sick.",
+            "coach_text": "Small fix: \"I didn't go to work today because I was sick.\"  \nThat sounds good. How did you feel after resting?",
+            "stt_wait_ms": 639.2,
+            "llm_ttft_ms": 407.6,
+            "llm_total_ms": 450.2,
+            "tts_ttfb_ms": 502.6,
+            "voice_to_voice_ms": 1568.9,
+            "coach_audio_s": 6.84,
+            "llm_in": 219,
+            "llm_out": 57,
+            "tts_chars": 106
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005314417177914112,
+          "tts": 0.029263803680981592,
+          "total": 0.034595245398773004
+        },
+        "wall_seconds": 6.75
+      },
+      "id": "e09",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1574.5,
+      "speech_s": 3.94,
+      "turn": {
+        "user_text": "My sister works as a engineer in the big company.",
+        "coach_text": "Small fix: \"My sister works as an engineer in the big company.\" That sounds exciting! What kind of projects does she work on?",
+        "stt_wait_ms": 784.5,
+        "llm_ttft_ms": 399.1,
+        "llm_total_ms": 430.8,
+        "tts_ttfb_ms": 494.4,
+        "voice_to_voice_ms": 1694.1,
+        "coach_audio_s": 7.88,
+        "llm_in": 219,
+        "llm_out": 191,
+        "tts_chars": 123
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.22,
+        "llm_in": 219,
+        "llm_out": 191,
+        "tts_chars": 123,
+        "turns": [
+          {
+            "user_text": "My sister works as a engineer in the big company.",
+            "coach_text": "Small fix: \"My sister works as an engineer in the big company.\" That sounds exciting! What kind of projects does she work on?",
+            "stt_wait_ms": 784.5,
+            "llm_ttft_ms": 399.1,
+            "llm_total_ms": 430.8,
+            "tts_ttfb_ms": 494.4,
+            "voice_to_voice_ms": 1694.1,
+            "coach_audio_s": 7.88,
+            "llm_in": 219,
+            "llm_out": 191,
+            "tts_chars": 123
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0007736496350364963,
+          "tts": 0.02693430656934306,
+          "total": 0.03250795620437955
+        },
+        "wall_seconds": 8.477
+      },
+      "id": "e10",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1287.0,
+      "speech_s": 2.0,
+      "turn": {
+        "user_text": "I look forward to meet you next week.",
+        "coach_text": "Small fix: \"I look forward to meeting you next week.\"  \nThat sounds great! When will you be arriving?",
+        "stt_wait_ms": 604.0,
+        "llm_ttft_ms": 179.4,
+        "llm_total_ms": 205.2,
+        "tts_ttfb_ms": 509.8,
+        "voice_to_voice_ms": 1306.7,
+        "coach_audio_s": 6.32,
+        "llm_in": 217,
+        "llm_out": 52,
+        "tts_chars": 97
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 5.5,
+        "llm_in": 217,
+        "llm_out": 52,
+        "tts_chars": 97,
+        "turns": [
+          {
+            "user_text": "I look forward to meet you next week.",
+            "coach_text": "Small fix: \"I look forward to meeting you next week.\"  \nThat sounds great! When will you be arriving?",
+            "stt_wait_ms": 604.0,
+            "llm_ttft_ms": 179.4,
+            "llm_total_ms": 205.2,
+            "tts_ttfb_ms": 509.8,
+            "voice_to_voice_ms": 1306.7,
+            "coach_audio_s": 6.32,
+            "llm_in": 217,
+            "llm_out": 52,
+            "tts_chars": 97
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0006066545454545454,
+          "tts": 0.03174545454545455,
+          "total": 0.037152109090909095
+        },
+        "wall_seconds": 5.755
+      },
+      "id": "e11",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1632.0,
+      "speech_s": 2.33,
+      "turn": {
+        "user_text": "We discussed about the project yesterday.",
+        "coach_text": "Small fix: \"We discussed the project yesterday.\"\n\nThat sounds great! How did the discussion go? Did you get any new ideas?",
+        "stt_wait_ms": 818.3,
+        "llm_ttft_ms": 413.1,
+        "llm_total_ms": 447.1,
+        "tts_ttfb_ms": 493.0,
+        "voice_to_voice_ms": 1731.8,
+        "coach_audio_s": 7.88,
+        "llm_in": 215,
+        "llm_out": 78,
+        "tts_chars": 118
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.88,
+        "llm_in": 215,
+        "llm_out": 78,
+        "tts_chars": 118,
+        "turns": [
+          {
+            "user_text": "We discussed about the project yesterday.",
+            "coach_text": "Small fix: \"We discussed the project yesterday.\"\n\nThat sounds great! How did the discussion go? Did you get any new ideas?",
+            "stt_wait_ms": 818.3,
+            "llm_ttft_ms": 413.1,
+            "llm_total_ms": 447.1,
+            "tts_ttfb_ms": 493.0,
+            "voice_to_voice_ms": 1731.8,
+            "coach_audio_s": 7.88,
+            "llm_in": 215,
+            "llm_out": 78,
+            "tts_chars": 118
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005636337209302325,
+          "tts": 0.03087209302325581,
+          "total": 0.03623572674418604
+        },
+        "wall_seconds": 7.079
+      },
+      "id": "e12",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 2270.3,
+      "speech_s": 3.21,
+      "turn": {
+        "user_text": "If I will have time, I will call you tomorrow.",
+        "coach_text": "Small fix: \"If I have time, I will call you tomorrow.\"\n\nSounds good! How do you usually decide when you have time?",
+        "stt_wait_ms": 835.6,
+        "llm_ttft_ms": 413.6,
+        "llm_total_ms": 453.8,
+        "tts_ttfb_ms": 1103.4,
+        "voice_to_voice_ms": 2369.8,
+        "coach_audio_s": 7.52,
+        "llm_in": 220,
+        "llm_out": 99,
+        "tts_chars": 111
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.98,
+        "llm_in": 220,
+        "llm_out": 99,
+        "tts_chars": 111,
+        "turns": [
+          {
+            "user_text": "If I will have time, I will call you tomorrow.",
+            "coach_text": "Small fix: \"If I have time, I will call you tomorrow.\"\n\nSounds good! How do you usually decide when you have time?",
+            "stt_wait_ms": 835.6,
+            "llm_ttft_ms": 413.6,
+            "llm_total_ms": 453.8,
+            "tts_ttfb_ms": 1103.4,
+            "voice_to_voice_ms": 2369.8,
+            "coach_audio_s": 7.52,
+            "llm_in": 220,
+            "llm_out": 99,
+            "tts_chars": 111
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004880178173719376,
+          "tts": 0.022249443207126948,
+          "total": 0.027537461024498885
+        },
+        "wall_seconds": 9.234
+      },
+      "id": "e13",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1665.9,
+      "speech_s": 2.91,
+      "turn": {
+        "user_text": "I'm interesting in learning new languages.",
+        "coach_text": "Small fix: \"I'm interested in learning new languages.\" That's great! Which languages are you thinking about?",
+        "stt_wait_ms": 848.8,
+        "llm_ttft_ms": 491.5,
+        "llm_total_ms": 514.5,
+        "tts_ttfb_ms": 510.6,
+        "voice_to_voice_ms": 1865.7,
+        "coach_audio_s": 7.0,
+        "llm_in": 215,
+        "llm_out": 60,
+        "tts_chars": 106
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.0,
+        "llm_in": 215,
+        "llm_out": 60,
+        "tts_chars": 106,
+        "turns": [
+          {
+            "user_text": "I'm interesting in learning new languages.",
+            "coach_text": "Small fix: \"I'm interested in learning new languages.\" That's great! Which languages are you thinking about?",
+            "stt_wait_ms": 848.8,
+            "llm_ttft_ms": 491.5,
+            "llm_total_ms": 514.5,
+            "tts_ttfb_ms": 510.6,
+            "voice_to_voice_ms": 1865.7,
+            "coach_audio_s": 7.0,
+            "llm_in": 215,
+            "llm_out": 60,
+            "tts_chars": 106
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004984285714285714,
+          "tts": 0.027257142857142855,
+          "total": 0.03255557142857143
+        },
+        "wall_seconds": 7.258
+      },
+      "id": "e14",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1723.8,
+      "speech_s": 3.07,
+      "turn": {
+        "user_text": "She has two childs and a dog.",
+        "coach_text": "Small fix: \"She has two children and a dog.\" That sounds like a busy household. How do you all keep the dog entertained?",
+        "stt_wait_ms": 751.4,
+        "llm_ttft_ms": 573.7,
+        "llm_total_ms": 629.8,
+        "tts_ttfb_ms": 506.6,
+        "voice_to_voice_ms": 1843.6,
+        "coach_audio_s": 7.84,
+        "llm_in": 216,
+        "llm_out": 222,
+        "tts_chars": 118
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.58,
+        "llm_in": 216,
+        "llm_out": 222,
+        "tts_chars": 118,
+        "turns": [
+          {
+            "user_text": "She has two childs and a dog.",
+            "coach_text": "Small fix: \"She has two children and a dog.\" That sounds like a busy household. How do you all keep the dog entertained?",
+            "stt_wait_ms": 751.4,
+            "llm_ttft_ms": 573.7,
+            "llm_total_ms": 629.8,
+            "tts_ttfb_ms": 506.6,
+            "voice_to_voice_ms": 1843.6,
+            "coach_audio_s": 7.84,
+            "llm_in": 216,
+            "llm_out": 222,
+            "tts_chars": 118
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0009232717678100264,
+          "tts": 0.028021108179419524,
+          "total": 0.03374437994722955
+        },
+        "wall_seconds": 7.862
+      },
+      "id": "e15",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1864.7,
+      "speech_s": 2.45,
+      "turn": {
+        "user_text": "I need to make my homework tonight.",
+        "coach_text": "Small fix: \"I need to do my homework tonight.\"  \nThat sounds good. Do you have a plan for how you'll tackle it?",
+        "stt_wait_ms": 868.2,
+        "llm_ttft_ms": 341.3,
+        "llm_total_ms": 375.9,
+        "tts_ttfb_ms": 777.5,
+        "voice_to_voice_ms": 2004.4,
+        "coach_audio_s": 6.6,
+        "llm_in": 216,
+        "llm_out": 89,
+        "tts_chars": 107
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.38,
+        "llm_in": 216,
+        "llm_out": 89,
+        "tts_chars": 107,
+        "turns": [
+          {
+            "user_text": "I need to make my homework tonight.",
+            "coach_text": "Small fix: \"I need to do my homework tonight.\"  \nThat sounds good. Do you have a plan for how you'll tackle it?",
+            "stt_wait_ms": 868.2,
+            "llm_ttft_ms": 341.3,
+            "llm_total_ms": 375.9,
+            "tts_ttfb_ms": 777.5,
+            "voice_to_voice_ms": 2004.4,
+            "coach_audio_s": 6.6,
+            "llm_in": 216,
+            "llm_out": 89,
+            "tts_chars": 107
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004923150357995226,
+          "tts": 0.022983293556085912,
+          "total": 0.028275608591885437
+        },
+        "wall_seconds": 8.685
+      },
+      "id": "e16",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1931.9,
+      "speech_s": 3.01,
+      "turn": {
+        "user_text": "He said me that he was very tired.",
+        "coach_text": "Small fix: \"He told me that he was very tired.\" I can imagine that must have been exhausting. How did you respond to him?",
+        "stt_wait_ms": 765.2,
+        "llm_ttft_ms": 571.8,
+        "llm_total_ms": 604.6,
+        "tts_ttfb_ms": 722.1,
+        "voice_to_voice_ms": 2071.7,
+        "coach_audio_s": 7.44,
+        "llm_in": 217,
+        "llm_out": 251,
+        "tts_chars": 119
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 9.3,
+        "llm_in": 217,
+        "llm_out": 251,
+        "tts_chars": 119,
+        "turns": [
+          {
+            "user_text": "He said me that he was very tired.",
+            "coach_text": "Small fix: \"He told me that he was very tired.\" I can imagine that must have been exhausting. How did you respond to him?",
+            "stt_wait_ms": 765.2,
+            "llm_ttft_ms": 571.8,
+            "llm_total_ms": 604.6,
+            "tts_ttfb_ms": 722.1,
+            "voice_to_voice_ms": 2071.7,
+            "coach_audio_s": 7.44,
+            "llm_in": 217,
+            "llm_out": 251,
+            "tts_chars": 119
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0008209677419354837,
+          "tts": 0.02303225806451613,
+          "total": 0.02865322580645161
+        },
+        "wall_seconds": 9.564
+      },
+      "id": "e17",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1934.3,
+      "speech_s": 2.8,
+      "turn": {
+        "user_text": "I have been to London two years ago.",
+        "coach_text": "Small fix: \"I went to London two years ago.\" That sounds better. What did you enjoy most about the city?",
+        "stt_wait_ms": 840.3,
+        "llm_ttft_ms": 438.6,
+        "llm_total_ms": 463.4,
+        "tts_ttfb_ms": 745.2,
+        "voice_to_voice_ms": 2033.9,
+        "coach_audio_s": 6.44,
+        "llm_in": 217,
+        "llm_out": 117,
+        "tts_chars": 102
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 8.22,
+        "llm_in": 217,
+        "llm_out": 117,
+        "tts_chars": 102,
+        "turns": [
+          {
+            "user_text": "I have been to London two years ago.",
+            "coach_text": "Small fix: \"I went to London two years ago.\" That sounds better. What did you enjoy most about the city?",
+            "stt_wait_ms": 840.3,
+            "llm_ttft_ms": 438.6,
+            "llm_total_ms": 463.4,
+            "tts_ttfb_ms": 745.2,
+            "voice_to_voice_ms": 2033.9,
+            "coach_audio_s": 6.44,
+            "llm_in": 217,
+            "llm_out": 117,
+            "tts_chars": 102
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005767153284671532,
+          "tts": 0.02233576642335766,
+          "total": 0.027712481751824815
+        },
+        "wall_seconds": 8.506
+      },
+      "id": "e18",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1868.0,
+      "speech_s": 3.68,
+      "turn": {
+        "user_text": "I moved to Ankara three years ago for work.",
+        "coach_text": "Nice to hear you settled in Ankara. How do you like the city so far?",
+        "stt_wait_ms": 793.9,
+        "llm_ttft_ms": 428.8,
+        "llm_total_ms": 533.6,
+        "tts_ttfb_ms": 740.4,
+        "voice_to_voice_ms": 1967.8,
+        "coach_audio_s": 3.92,
+        "llm_in": 218,
+        "llm_out": 30,
+        "tts_chars": 67
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.98,
+        "llm_in": 218,
+        "llm_out": 30,
+        "tts_chars": 67,
+        "turns": [
+          {
+            "user_text": "I moved to Ankara three years ago for work.",
+            "coach_text": "Nice to hear you settled in Ankara. How do you like the city so far?",
+            "stt_wait_ms": 793.9,
+            "llm_ttft_ms": 428.8,
+            "llm_total_ms": 533.6,
+            "tts_ttfb_ms": 740.4,
+            "voice_to_voice_ms": 1967.8,
+            "coach_audio_s": 3.92,
+            "llm_in": 218,
+            "llm_out": 30,
+            "tts_chars": 67
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0003598496240601504,
+          "tts": 0.015112781954887218,
+          "total": 0.02027263157894737
+        },
+        "wall_seconds": 8.246
+      },
+      "id": "c01",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1824.6,
+      "speech_s": 3.84,
+      "turn": {
+        "user_text": "My favorite hobby is playing basketball on weekends.",
+        "coach_text": "Nice! Basketball is a great way to stay active. Do you play with a regular team or just shoot hoops with friends?",
+        "stt_wait_ms": 968.5,
+        "llm_ttft_ms": 368.5,
+        "llm_total_ms": 395.2,
+        "tts_ttfb_ms": 732.9,
+        "voice_to_voice_ms": 2084.3,
+        "coach_audio_s": 7.44,
+        "llm_in": 217,
+        "llm_out": 38,
+        "tts_chars": 112
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 9.38,
+        "llm_in": 217,
+        "llm_out": 38,
+        "tts_chars": 112,
+        "turns": [
+          {
+            "user_text": "My favorite hobby is playing basketball on weekends.",
+            "coach_text": "Nice! Basketball is a great way to stay active. Do you play with a regular team or just shoot hoops with friends?",
+            "stt_wait_ms": 968.5,
+            "llm_ttft_ms": 368.5,
+            "llm_total_ms": 395.2,
+            "tts_ttfb_ms": 732.9,
+            "voice_to_voice_ms": 2084.3,
+            "coach_audio_s": 7.44,
+            "llm_in": 217,
+            "llm_out": 38,
+            "tts_chars": 112
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0003234754797441364,
+          "tts": 0.021492537313432834,
+          "total": 0.02661601279317697
+        },
+        "wall_seconds": 9.654
+      },
+      "id": "c02",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1788.7,
+      "speech_s": 2.31,
+      "turn": {
+        "user_text": "I usually drink tea in the morning.",
+        "coach_text": "That sounds like a nice routine. Do you prefer black tea or something flavored? What\u2019s your favorite tea brand?",
+        "stt_wait_ms": 834.7,
+        "llm_ttft_ms": 212.6,
+        "llm_total_ms": 232.9,
+        "tts_ttfb_ms": 818.5,
+        "voice_to_voice_ms": 1868.5,
+        "coach_audio_s": 6.16,
+        "llm_in": 216,
+        "llm_out": 69,
+        "tts_chars": 109
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.48,
+        "llm_in": 216,
+        "llm_out": 69,
+        "tts_chars": 109,
+        "turns": [
+          {
+            "user_text": "I usually drink tea in the morning.",
+            "coach_text": "That sounds like a nice routine. Do you prefer black tea or something flavored? What\u2019s your favorite tea brand?",
+            "stt_wait_ms": 834.7,
+            "llm_ttft_ms": 212.6,
+            "llm_total_ms": 232.9,
+            "tts_ttfb_ms": 818.5,
+            "voice_to_voice_ms": 1868.5,
+            "coach_audio_s": 6.16,
+            "llm_in": 216,
+            "llm_out": 69,
+            "tts_chars": 109
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0004937967914438502,
+          "tts": 0.026229946524064168,
+          "total": 0.031523743315508015
+        },
+        "wall_seconds": 7.748
+      },
+      "id": "c03",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 2111.5,
+      "speech_s": 4.64,
+      "turn": {
+        "user_text": "Last night, I watched a really interesting documentary.",
+        "coach_text": "That sounds great! What was the documentary about?",
+        "stt_wait_ms": 1560.8,
+        "llm_ttft_ms": 194.7,
+        "llm_total_ms": 207.5,
+        "tts_ttfb_ms": 532.1,
+        "voice_to_voice_ms": 2291.2,
+        "coach_audio_s": 2.68,
+        "llm_in": 218,
+        "llm_out": 23,
+        "tts_chars": 49
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.7,
+        "llm_in": 218,
+        "llm_out": 23,
+        "tts_chars": 49,
+        "turns": [
+          {
+            "user_text": "Last night, I watched a really interesting documentary.",
+            "coach_text": "That sounds great! What was the documentary about?",
+            "stt_wait_ms": 1560.8,
+            "llm_ttft_ms": 194.7,
+            "llm_total_ms": 207.5,
+            "tts_ttfb_ms": 532.1,
+            "voice_to_voice_ms": 2291.2,
+            "coach_audio_s": 2.68,
+            "llm_in": 218,
+            "llm_out": 23,
+            "tts_chars": 49
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0003532987012987014,
+          "tts": 0.011454545454545455,
+          "total": 0.016607844155844154
+        },
+        "wall_seconds": 7.954
+      },
+      "id": "c04",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1566.2,
+      "speech_s": 3.44,
+      "turn": {
+        "user_text": "I've been studying English for two years.",
+        "coach_text": "That's great! How do you usually practice your English?",
+        "stt_wait_ms": 925.3,
+        "llm_ttft_ms": 373.6,
+        "llm_total_ms": 387.1,
+        "tts_ttfb_ms": 522.8,
+        "voice_to_voice_ms": 1826.0,
+        "coach_audio_s": 3.32,
+        "llm_in": 216,
+        "llm_out": 55,
+        "tts_chars": 54
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 6.18,
+        "llm_in": 216,
+        "llm_out": 55,
+        "tts_chars": 54,
+        "turns": [
+          {
+            "user_text": "I've been studying English for two years.",
+            "coach_text": "That's great! How do you usually practice your English?",
+            "stt_wait_ms": 925.3,
+            "llm_ttft_ms": 373.6,
+            "llm_total_ms": 387.1,
+            "tts_ttfb_ms": 522.8,
+            "voice_to_voice_ms": 1826.0,
+            "coach_audio_s": 3.32,
+            "llm_in": 216,
+            "llm_out": 55,
+            "tts_chars": 54
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048000000000000004,
+          "llm": 0.00054873786407767,
+          "tts": 0.015728155339805826,
+          "total": 0.021076893203883493
+        },
+        "wall_seconds": 6.436
+      },
+      "id": "c05",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1578.2,
+      "speech_s": 2.64,
+      "turn": {
+        "user_text": "Could you recommend a good book for beginners?",
+        "coach_text": "Sure! I\u2019d suggest \u201cEnglish for Everyone: Beginner\u201d by DK. It\u2019s clear and full of practice. Have you tried any beginner books before?",
+        "stt_wait_ms": 784.2,
+        "llm_ttft_ms": 350.7,
+        "llm_total_ms": 404.0,
+        "tts_ttfb_ms": 492.1,
+        "voice_to_voice_ms": 1677.9,
+        "coach_audio_s": 8.84,
+        "llm_in": 217,
+        "llm_out": 44,
+        "tts_chars": 130
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.22,
+        "llm_in": 217,
+        "llm_out": 44,
+        "tts_chars": 130,
+        "turns": [
+          {
+            "user_text": "Could you recommend a good book for beginners?",
+            "coach_text": "Sure! I\u2019d suggest \u201cEnglish for Everyone: Beginner\u201d by DK. It\u2019s clear and full of practice. Have you tried any beginner books before?",
+            "stt_wait_ms": 784.2,
+            "llm_ttft_ms": 350.7,
+            "llm_total_ms": 404.0,
+            "tts_ttfb_ms": 492.1,
+            "voice_to_voice_ms": 1677.9,
+            "coach_audio_s": 8.84,
+            "llm_in": 217,
+            "llm_out": 44,
+            "tts_chars": 130
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.00043819944598337947,
+          "tts": 0.032409972299168976,
+          "total": 0.03764817174515235
+        },
+        "wall_seconds": 7.453
+      },
+      "id": "c06",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1866.3,
+      "speech_s": 2.89,
+      "turn": {
+        "user_text": "We are planning a trip to the mountains next month.",
+        "coach_text": "That sounds exciting! What kind of activities are you hoping to do in the mountains? Are you planning a hike or a camping trip?",
+        "stt_wait_ms": 822.3,
+        "llm_ttft_ms": 483.7,
+        "llm_total_ms": 512.7,
+        "tts_ttfb_ms": 494.6,
+        "voice_to_voice_ms": 1806.0,
+        "coach_audio_s": 6.28,
+        "llm_in": 219,
+        "llm_out": 81,
+        "tts_chars": 125
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 7.02,
+        "llm_in": 219,
+        "llm_out": 81,
+        "tts_chars": 125,
+        "turns": [
+          {
+            "user_text": "We are planning a trip to the mountains next month.",
+            "coach_text": "That sounds exciting! What kind of activities are you hoping to do in the mountains? Are you planning a hike or a camping trip?",
+            "stt_wait_ms": 822.3,
+            "llm_ttft_ms": 483.7,
+            "llm_total_ms": 512.7,
+            "tts_ttfb_ms": 494.6,
+            "voice_to_voice_ms": 1806.0,
+            "coach_audio_s": 6.28,
+            "llm_in": 219,
+            "llm_out": 81,
+            "tts_chars": 125
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0005674358974358975,
+          "tts": 0.032051282051282055,
+          "total": 0.03741871794871795
+        },
+        "wall_seconds": 7.247
+      },
+      "id": "c07",
+      "repeat": 1
+    },
+    {
+      "client_v2v_ms": 1635.3,
+      "speech_s": 2.64,
+      "turn": {
+        "user_text": "She works at a hospital near my house.",
+        "coach_text": "That sounds convenient. Do you visit the hospital often?",
+        "stt_wait_ms": 856.9,
+        "llm_ttft_ms": 435.3,
+        "llm_total_ms": 447.3,
+        "tts_ttfb_ms": 518.6,
+        "voice_to_voice_ms": 1815.0,
+        "coach_audio_s": 3.72,
+        "llm_in": 217,
+        "llm_out": 59,
+        "tts_chars": 55
+      },
+      "turns": 1,
+      "summary": {
+        "profile": "endpointing",
+        "llm_model": "openai/gpt-oss-20b",
+        "stt_seconds": 5.54,
+        "llm_in": 217,
+        "llm_out": 59,
+        "tts_chars": 55,
+        "turns": [
+          {
+            "user_text": "She works at a hospital near my house.",
+            "coach_text": "That sounds convenient. Do you visit the hospital often?",
+            "stt_wait_ms": 856.9,
+            "llm_ttft_ms": 435.3,
+            "llm_total_ms": 447.3,
+            "tts_ttfb_ms": 518.6,
+            "voice_to_voice_ms": 1815.0,
+            "coach_audio_s": 3.72,
+            "llm_in": 217,
+            "llm_out": 59,
+            "tts_chars": 55
+          }
+        ],
+        "cost_per_min_usd": {
+          "stt": 0.0048,
+          "llm": 0.0006295667870036101,
+          "tts": 0.017870036101083033,
+          "total": 0.02329960288808664
+        },
+        "wall_seconds": 5.771
+      },
+      "id": "c08",
+      "repeat": 1
+    }
+  ]
+}

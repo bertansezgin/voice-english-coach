@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-10 00:17",
+  "prices": {
+    "stt_per_min": 0.0048,
+    "tts_per_1k_chars": 0.03,
+    "llm_per_1m": {
+      "openai/gpt-oss-20b": [
+        0.17,
+        0.36
+      ],
+      "openai/gpt-oss-120b": [
+        0.33,
+        0.71
+      ]
+    }
+  },
+  "profiles": {
+    "baseline": {
+      "profile": "baseline",
+      "settings": {
+        "turn_detect": "utterance_end",
+        "stream_tts": false,
+        "reasoning_effort": "medium",
+        "llm_model": "openai/gpt-oss-20b",
+        "endpointing_ms": 300,
+        "utterance_end_ms": 1000
+      },
+      "runs": 52,
+      "completed": 52,
+      "split_turns": 0,
+      "client_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 2907,
+        "p95": 3314,
+        "mean": 2910
+      },
+      "server_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 3033,
+        "p95": 3493,
+        "mean": 3030
+      },
+      "stt_wait_ms": {
+        "n": 52,
+        "p50": 1820,
+        "p95": 1938,
+        "mean": 1804
+      },
+      "llm_ttft_ms": {
+        "n": 52,
+        "p50": 537,
+        "p95": 836,
+        "mean": 553
+      },
+      "tts_ttfb_ms": {
+        "n": 52,
+        "p50": 680,
+        "p95": 797,
+        "mean": 645
+      },
+      "conversation_minutes": 10.82,
+      "cost_per_min_usd": {
+        "stt": 0.0048,
+        "llm": 0.00062,
+        "tts": 0.01463,
+        "total": 0.02006
+      },
+      "audio_path_eval": {
+        "n": 52,
+        "correction_accuracy": 0.9722222222222222,
+        "missed_or_wrong": [
+          "e16"
+        ],
+        "false_correction_rate": 0.0,
+        "false_corrections": [],
+        "overall_pass": 0.9807692307692307
+      },
+      "transcripts_differing": 8
+    },
+    "stream_tts": {
+      "profile": "stream_tts",
+      "settings": {
+        "turn_detect": "utterance_end",
+        "stream_tts": true,
+        "reasoning_effort": "medium",
+        "llm_model": "openai/gpt-oss-20b",
+        "endpointing_ms": 300,
+        "utterance_end_ms": 1000
+      },
+      "runs": 52,
+      "completed": 52,
+      "split_turns": 0,
+      "client_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 2863,
+        "p95": 3312,
+        "mean": 2924
+      },
+      "server_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 3000,
+        "p95": 3397,
+        "mean": 3042
+      },
+      "stt_wait_ms": {
+        "n": 52,
+        "p50": 1809,
+        "p95": 1935,
+        "mean": 1802
+      },
+      "llm_ttft_ms": {
+        "n": 52,
+        "p50": 589,
+        "p95": 730,
+        "mean": 556
+      },
+      "tts_ttfb_ms": {
+        "n": 52,
+        "p50": 710,
+        "p95": 805,
+        "mean": 672
+      },
+      "conversation_minutes": 10.68,
+      "cost_per_min_usd": {
+        "stt": 0.0048,
+        "llm": 0.00062,
+        "tts": 0.0149,
+        "total": 0.02032
+      },
+      "audio_path_eval": {
+        "n": 52,
+        "correction_accuracy": 1.0,
+        "missed_or_wrong": [],
+        "false_correction_rate": 0.0,
+        "false_corrections": [],
+        "overall_pass": 1.0
+      },
+      "transcripts_differing": 8
+    },
+    "low_reasoning": {
+      "profile": "low_reasoning",
+      "settings": {
+        "turn_detect": "utterance_end",
+        "stream_tts": true,
+        "reasoning_effort": "low",
+        "llm_model": "openai/gpt-oss-20b",
+        "endpointing_ms": 300,
+        "utterance_end_ms": 1000
+      },
+      "runs": 52,
+      "completed": 52,
+      "split_turns": 0,
+      "client_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 2694,
+        "p95": 2971,
+        "mean": 2737
+      },
+      "server_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 2817,
+        "p95": 3101,
+        "mean": 2860
+      },
+      "stt_wait_ms": {
+        "n": 52,
+        "p50": 1823,
+        "p95": 1958,
+        "mean": 1814
+      },
+      "llm_ttft_ms": {
+        "n": 52,
+        "p50": 389,
+        "p95": 507,
+        "mean": 369
+      },
+      "tts_ttfb_ms": {
+        "n": 52,
+        "p50": 673,
+        "p95": 815,
+        "mean": 664
+      },
+      "conversation_minutes": 10.7,
+      "cost_per_min_usd": {
+        "stt": 0.0048,
+        "llm": 0.0003,
+        "tts": 0.01535,
+        "total": 0.02046
+      },
+      "audio_path_eval": {
+        "n": 52,
+        "correction_accuracy": 1.0,
+        "missed_or_wrong": [],
+        "false_correction_rate": 0.0,
+        "false_corrections": [],
+        "overall_pass": 1.0
+      },
+      "transcripts_differing": 8
+    },
+    "endpointing": {
+      "profile": "endpointing",
+      "settings": {
+        "turn_detect": "endpointing",
+        "stream_tts": true,
+        "reasoning_effort": "low",
+        "llm_model": "openai/gpt-oss-20b",
+        "endpointing_ms": 300,
+        "utterance_end_ms": 1000
+      },
+      "runs": 52,
+      "completed": 51,
+      "split_turns": 0,
+      "client_voice_to_voice_ms": {
+        "n": 51,
+        "p50": 1825,
+        "p95": 2203,
+        "mean": 1808
+      },
+      "server_voice_to_voice_ms": {
+        "n": 51,
+        "p50": 1922,
+        "p95": 2383,
+        "mean": 1928
+      },
+      "stt_wait_ms": {
+        "n": 51,
+        "p50": 818,
+        "p95": 1029,
+        "mean": 850
+      },
+      "llm_ttft_ms": {
+        "n": 51,
+        "p50": 408,
+        "p95": 552,
+        "mean": 382
+      },
+      "tts_ttfb_ms": {
+        "n": 51,
+        "p50": 726,
+        "p95": 860,
+        "mean": 684
+      },
+      "conversation_minutes": 9.63,
+      "cost_per_min_usd": {
+        "stt": 0.0048,
+        "llm": 0.00034,
+        "tts": 0.01669,
+        "total": 0.02183
+      },
+      "audio_path_eval": {
+        "n": 51,
+        "correction_accuracy": 1.0,
+        "missed_or_wrong": [],
+        "false_correction_rate": 0.0,
+        "false_corrections": [],
+        "overall_pass": 1.0
+      },
+      "transcripts_differing": 8
+    },
+    "improved": {
+      "profile": "improved",
+      "settings": {
+        "turn_detect": "endpointing",
+        "stream_tts": true,
+        "reasoning_effort": "low",
+        "llm_model": "openai/gpt-oss-20b",
+        "endpointing_ms": 300,
+        "utterance_end_ms": 1000
+      },
+      "runs": 52,
+      "completed": 52,
+      "split_turns": 0,
+      "client_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 1307,
+        "p95": 2037,
+        "mean": 1393
+      },
+      "server_voice_to_voice_ms": {
+        "n": 52,
+        "p50": 1428,
+        "p95": 2196,
+        "mean": 1513
+      },
+      "stt_wait_ms": {
+        "n": 52,
+        "p50": 832,
+        "p95": 1508,
+        "mean": 910
+      },
+      "llm_ttft_ms": {
+        "n": 52,
+        "p50": 336,
+        "p95": 450,
+        "mean": 333
+      },
+      "tts_ttfb_ms": {
+        "n": 52,
+        "p50": 244,
+        "p95": 331,
+        "mean": 257
+      },
+      "conversation_minutes": 9.33,
+      "cost_per_min_usd": {
+        "stt": 0.0048,
+        "llm": 0.00034,
+        "tts": 0.01724,
+        "total": 0.02238
+      },
+      "audio_path_eval": {
+        "n": 52,
+        "correction_accuracy": 1.0,
+        "missed_or_wrong": [],
+        "false_correction_rate": 0.0,
+        "false_corrections": [],
+        "overall_pass": 1.0
+      },
+      "transcripts_differing": 8
+    }
+  }
+}

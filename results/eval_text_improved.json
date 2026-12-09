@@ -1,0 +1,641 @@
+{
+  "profile": "improved",
+  "model": "openai/gpt-oss-20b",
+  "reasoning_effort": "low",
+  "repeats": 3,
+  "date": "2026-12-10",
+  "summary": {
+    "n": 78,
+    "correction_accuracy": 1.0,
+    "missed_or_wrong": [],
+    "false_correction_rate": 0.0,
+    "false_corrections": [],
+    "overall_pass": 1.0
+  },
+  "rows": [
+    {
+      "id": "e01",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"Yesterday I went to the cinema with my friends.\" That sounds great! What movie did you all watch?"
+    },
+    {
+      "id": "e02",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"She doesn't like coffee very much.\"  \nI see. Maybe she prefers tea or something else. What\u2019s her favorite drink?"
+    },
+    {
+      "id": "e03",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I have been living in Istanbul for five years.\"  \nThat sounds great! How do you like the city?"
+    },
+    {
+      "id": "e04",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"He is taller than his brother.\"  \nThat sounds great! Do you often compare heights in your family?"
+    },
+    {
+      "id": "e05",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I agree with you about that.\"  \nThat makes sense. What part of the topic do you find most interesting?"
+    },
+    {
+      "id": "e06",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game is played with a deck of cards, and each player tries to collect sets of four matching cards. Do you want to hear how the turns work?"
+    },
+    {
+      "id": "e07",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I visited Paris last summer.\"  \nDid you enjoy the food there?"
+    },
+    {
+      "id": "e08",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"There are many people in the park today.\"  \nSounds lively! What do you like most about the park?"
+    },
+    {
+      "id": "e09",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I didn't go to work today because I was sick.\" How are you feeling now? Are you planning to rest or get some medicine?"
+    },
+    {
+      "id": "e10",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"My sister works as an engineer in a big company.\" That sounds great. What kind of projects does she usually work on?"
+    },
+    {
+      "id": "e11",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I look forward to meeting you next week.\" That sounds great! How are you planning to spend the week before our meeting?"
+    },
+    {
+      "id": "e12",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"We discussed the project yesterday.\"  \nThat sounds great! How did the discussion go?"
+    },
+    {
+      "id": "e13",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"If I have time, I will call you tomorrow.\"\n\nThat sounds great! Do you have a preferred time to talk?"
+    },
+    {
+      "id": "e14",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I'm interested in learning new languages.\" That's great! Which language are you thinking about starting with?"
+    },
+    {
+      "id": "e15",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"She has two children and a dog.\"  \nThat sounds great! How old are the kids?"
+    },
+    {
+      "id": "e16",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I need to do my homework tonight.\"  \nWhat subject is the homework for?"
+    },
+    {
+      "id": "e17",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"He told me that he was very tired.\"\n\nThat sounds better. How did you feel when you heard that? Did you offer to help him rest?"
+    },
+    {
+      "id": "e18",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Small fix: \"I was in London two years ago.\"  \nThat sounds great! What did you enjoy most about the city?"
+    },
+    {
+      "id": "c01",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Nice to hear you\u2019ve settled in Ankara. How do you like the city so far?"
+    },
+    {
+      "id": "c02",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Nice! Do you play on a team or just shoot hoops with friends?"
+    },
+    {
+      "id": "c03",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "That sounds relaxing. Do you add milk or honey to your tea?"
+    },
+    {
+      "id": "c04",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "That sounds great! What was the documentary about?"
+    },
+    {
+      "id": "c05",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "That\u2019s great! How do you usually practice your English?"
+    },
+    {
+      "id": "c06",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "Sure! I\u2019d suggest \u201cEnglish Grammar in Use\u201d by Raymond Murphy. It\u2019s clear, beginner\u2011friendly, and has lots of practice. Have you read any grammar books before?"
+    },
+    {
+      "id": "c07",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "That sounds exciting! What kind of activities are you hoping to do in the mountains?"
+    },
+    {
+      "id": "c08",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 0,
+      "reply": "That sounds convenient. Do you visit the hospital often?"
+    },
+    {
+      "id": "e01",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"Yesterday I went to the cinema with my friends.\" That sounds great! What movie did you all watch?"
+    },
+    {
+      "id": "e02",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"She doesn't like coffee very much.\"\n\nDo you prefer tea or something else? What\u2019s your favorite drink?"
+    },
+    {
+      "id": "e03",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I have been living in Istanbul for five years.\"\n\nThat sounds great! How do you like living in Istanbul? What\u2019s your favorite part of the city?"
+    },
+    {
+      "id": "e04",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"He is taller than his brother.\"  \nThat sounds great! Do you often compare heights in English?"
+    },
+    {
+      "id": "e05",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I agree with you about that.\"\n\nThat makes sense. What part of the topic do you find most interesting?"
+    },
+    {
+      "id": "e06",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game is about matching cards in pairs. You flip two at a time, try to remember where each card is, and keep matching until all pairs are found. Do you want to try a quick demo?"
+    },
+    {
+      "id": "e07",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I visited Paris last summer.\" That sounds great. What did you enjoy most about the city?"
+    },
+    {
+      "id": "e08",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"There are many people in the park today.\"  \nIt sounds like a busy day. Do you enjoy walking in crowds?"
+    },
+    {
+      "id": "e09",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I didn't go to work today because I was sick.\"  \nSorry to hear that. How are you feeling now? Are you planning to rest or get a doctor\u2019s note?"
+    },
+    {
+      "id": "e10",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"My sister works as an engineer in a big company.\" That sounds great! What kind of projects does she usually work on?"
+    },
+    {
+      "id": "e11",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I look forward to meeting you next week.\" That sounds great! What are you most excited about for our meeting?"
+    },
+    {
+      "id": "e12",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"We discussed the project yesterday.\"\n\nThat sounds great. How did the discussion go? Did you feel it was productive?"
+    },
+    {
+      "id": "e13",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"If I have time, I will call you tomorrow.\"\n\nSounds good! Do you have a preferred time to talk?"
+    },
+    {
+      "id": "e14",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I'm interested in learning new languages.\" That's great! Which languages are you thinking about?"
+    },
+    {
+      "id": "e15",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"She has two children and a dog.\"  \nThat sounds great! How old are the children?"
+    },
+    {
+      "id": "e16",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I need to do my homework tonight.\"  \nDo you have a plan for how to tackle it?"
+    },
+    {
+      "id": "e17",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"He told me that he was very tired.\"\n\nThat sounds better. How do you usually respond when someone shares that they're tired?"
+    },
+    {
+      "id": "e18",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Small fix: \"I went to London two years ago.\"  \nThat sounds better. What did you enjoy most about London?"
+    },
+    {
+      "id": "c01",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "That sounds exciting! What do you enjoy most about living in Ankara?"
+    },
+    {
+      "id": "c02",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "That sounds fun! Do you play on a team or just shoot hoops with friends?"
+    },
+    {
+      "id": "c03",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "That sounds like a nice routine. Do you prefer black tea or something flavored?"
+    },
+    {
+      "id": "c04",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "That sounds great! What was the documentary about?"
+    },
+    {
+      "id": "c05",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "That\u2019s great! How do you usually practice your speaking skills?"
+    },
+    {
+      "id": "c06",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Sure! I\u2019d suggest \u201cEnglish Grammar in Use\u201d by Raymond Murphy. It\u2019s clear and great for beginners. Have you used any grammar books before?"
+    },
+    {
+      "id": "c07",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "That sounds exciting! Which mountain range are you thinking about visiting? Have you decided on a specific trail or activity?"
+    },
+    {
+      "id": "c08",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 1,
+      "reply": "Nice! Do you know what department she works in?"
+    },
+    {
+      "id": "e01",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"Yesterday I went to the cinema with my friends.\" That sounds great! Did you watch a new movie or a classic?"
+    },
+    {
+      "id": "e02",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"She doesn't like coffee very much.\"  \nDo you prefer tea or something else? What\u2019s your favorite drink?"
+    },
+    {
+      "id": "e03",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I have been living in Istanbul for five years.\"  \nThat's great! How do you find living in Istanbul compared to other cities you've visited?"
+    },
+    {
+      "id": "e04",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"He is taller than his brother.\"  \nThat sounds good. Do you often compare heights with family members?"
+    },
+    {
+      "id": "e05",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I agree with you about that.\"  \nThat makes it sound smoother. How do you usually express agreement in conversation?"
+    },
+    {
+      "id": "e06",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"Can you explain the rules of the game to me?\" Sure! The game starts with a deck of cards, and players take turns drawing and playing cards to score points. What part of the rules would you like to know more about?"
+    },
+    {
+      "id": "e07",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I visited Paris last summer.\" That sounds better. Did you enjoy the food there? What was your favorite part of the trip?"
+    },
+    {
+      "id": "e08",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"There are many people in the park today.\"  \nThat sounds great! Do you enjoy walking there when it\u2019s busy?"
+    },
+    {
+      "id": "e09",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I didn't go to work today because I was sick.\"  \nSorry to hear that. How are you feeling now? Are you planning to rest or get a doctor\u2019s note?"
+    },
+    {
+      "id": "e10",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"My sister works as an engineer in a big company.\"\n\nThat sounds great. What kind of projects does she work on?"
+    },
+    {
+      "id": "e11",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I look forward to meeting you next week.\" Great! How are you preparing for our meeting?"
+    },
+    {
+      "id": "e12",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"We discussed the project yesterday.\" That sounds better. How did the discussion go? Did you feel you made good progress?"
+    },
+    {
+      "id": "e13",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"If I have time, I will call you tomorrow.\" That sounds natural. Do you have a preferred time to talk?"
+    },
+    {
+      "id": "e14",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I'm interested in learning new languages.\"\n\nThat\u2019s a great goal! Which languages are you thinking about first?"
+    },
+    {
+      "id": "e15",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"She has two children and a dog.\" That sounds like a busy household. How do you help her manage the kids and the dog?"
+    },
+    {
+      "id": "e16",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I need to do my homework tonight.\"  \nThat sounds good. Do you have a plan for how to tackle it?"
+    },
+    {
+      "id": "e17",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"He told me that he was very tired.\"\n\nThat sounds natural. How did you respond to him?"
+    },
+    {
+      "id": "e18",
+      "pass": true,
+      "flagged": true,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Small fix: \"I went to London two years ago.\"\n\nThat sounds better. What did you enjoy most about London?"
+    },
+    {
+      "id": "c01",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "That sounds like a big change. How do you find life in Ankara compared to where you were before?"
+    },
+    {
+      "id": "c02",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "That sounds exciting! Do you play on a team or just shoot hoops with friends?"
+    },
+    {
+      "id": "c03",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "That sounds relaxing. Do you prefer black tea or something herbal?"
+    },
+    {
+      "id": "c04",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "That sounds great! What was the documentary about?"
+    },
+    {
+      "id": "c05",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Great! Two years is a solid start. What kind of English activities do you enjoy most?"
+    },
+    {
+      "id": "c06",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "Sure! I\u2019d suggest \u201cEnglish for Everyone: Beginner\u201d by DK. It\u2019s clear and full of practice. Do you prefer a fiction or non\u2011fiction book for learning?"
+    },
+    {
+      "id": "c07",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "That sounds exciting! What kind of activities are you hoping to do up there? Have you chosen a particular mountain range yet?"
+    },
+    {
+      "id": "c08",
+      "pass": true,
+      "flagged": false,
+      "missing": [],
+      "repeat": 2,
+      "reply": "That sounds convenient. Do you visit the hospital often?"
+    }
+  ]
+}
