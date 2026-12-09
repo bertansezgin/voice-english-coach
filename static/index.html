@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Voice English Coach</title>
+<style>
+  :root { --bg:#f7f7f5; --fg:#1d1d1b; --muted:#6b6b66; --card:#fff; --line:#e3e3de; --accent:#1f5f8b; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#161615; --fg:#ececea; --muted:#9a9a94; --card:#20201f; --line:#33332f; --accent:#7fb4dc; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.5 system-ui, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 24px 16px 48px; }
+  h1 { font-size: 22px; margin: 0 0 4px; }
+  p.sub { color: var(--muted); margin: 0 0 20px; }
+  .bar { display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-bottom:16px; }
+  button { font:inherit; padding:10px 18px; border-radius:8px; border:1px solid var(--accent); background:var(--accent); color:var(--bg); cursor:pointer; }
+  button.stop { background:transparent; color:var(--accent); }
+  select { font:inherit; padding:8px; border-radius:8px; border:1px solid var(--line); background:var(--card); color:var(--fg); }
+  #status { color: var(--muted); }
+  #log { display:flex; flex-direction:column; gap:10px; }
+  .msg { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:10px 14px; }
+  .msg.you { border-left:3px solid var(--muted); }
+  .msg.coach { border-left:3px solid var(--accent); }
+  .who { font-size:12px; color:var(--muted); text-transform: none; }
+  .m { font-size:12px; color:var(--muted); font-variant-numeric: tabular-nums; margin-top:4px; }
+  #live { color: var(--muted); font-style: italic; min-height: 1.5em; margin: 8px 0 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Voice English Coach</h1>
+  <p class="sub">Speak English. The coach fixes one mistake, then keeps the conversation going. Use headphones.</p>
+  <div class="bar">
+    <button id="start">Start talking</button>
+    <select id="profile" aria-label="Pipeline profile">
+      <option value="improved">improved</option>
+      <option value="baseline">baseline</option>
+    </select>
+    <span id="status">idle</span>
+  </div>
+  <div id="live"></div>
+  <div id="log"></div>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>
