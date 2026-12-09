@@ -134,19 +134,32 @@ class DeepgramTTS:
         """Open the HTTPS connection before it is needed (free metadata call)."""
         await self._client.get("https://api.deepgram.com/v1/projects")
 
-    async def stream(self, text: str) -> AsyncIterator[bytes]:
-        """Yield int16 PCM; every chunk has an even number of bytes."""
+    async def stream(self, text: str, retries: int = 1) -> AsyncIterator[bytes]:
+        """Yield int16 PCM; every chunk has an even number of bytes.
+
+        A 5xx answer (before any audio) is retried ``retries`` times: one
+        benchmark run in 260 failed on a single 503 from the TTS endpoint.
+        """
+        for attempt in range(retries + 1):
+            async with self._client.stream(
+                "POST", "https://api.deepgram.com/v1/speak", params=self._params, json={"text": text}
+            ) as r:
+                if r.status_code >= 500 and attempt < retries:
+                    continue
+                r.raise_for_status()
+                async for chunk in self._even(r.aiter_bytes()):
+                    yield chunk
+                return
+
+    @staticmethod
+    async def _even(chunks: AsyncIterator[bytes]) -> AsyncIterator[bytes]:
         carry = b""
-        async with self._client.stream(
-            "POST", "https://api.deepgram.com/v1/speak", params=self._params, json={"text": text}
-        ) as r:
-            r.raise_for_status()
-            async for chunk in r.aiter_bytes():
-                chunk = carry + chunk
-                cut = len(chunk) - len(chunk) % 2
-                carry = chunk[cut:]
-                if cut:
-                    yield chunk[:cut]
+        async for chunk in chunks:
+            chunk = carry + chunk
+            cut = len(chunk) - len(chunk) % 2
+            carry = chunk[cut:]
+            if cut:
+                yield chunk[:cut]
 
     async def close(self) -> None:
         await self._client.aclose()
