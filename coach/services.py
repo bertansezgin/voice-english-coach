@@ -94,6 +94,9 @@ class GroqLLM:
         """Open the HTTPS connection before it is needed (free metadata call)."""
         await self._client.models.list()
 
+    async def close(self) -> None:
+        await self._client.close()
+
     async def stream(self, messages: list[dict]) -> AsyncIterator[str]:
         self.last_usage = (0, 0)
         resp = await self._client.chat.completions.create(
@@ -165,7 +168,7 @@ def make_services(keys: Keys, profile: Profile) -> Services:
 
 
 async def aclose_services(s: Services) -> None:
-    for c in (s.stt, s.tts):
+    for c in (s.stt, s.llm, s.tts):
         close = getattr(c, "close", None)
         if close:
             await close()
